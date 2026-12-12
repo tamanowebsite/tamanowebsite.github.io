@@ -19,8 +19,25 @@ eleventyComputed:
 
 <section class="intro-section container">
   <h2>{{ item.title }}</h2>
-  <p>{{ item.content }}</p>
-  <p style="margin-top:25px;">
-    This section is being developed as part of our ongoing family digital heritage project.
-  </p>
+  {% if item.url == "/biography" %}
+    {% for paragraph in item.content.split("\n\n") %}
+      <p>{{ paragraph }}</p>
+    {% endfor %}
+    <p style="margin-top:25px;"><a href="/the-road-from-ranao/">Read the complete memoir, The Road from Ranao</a></p>
+    <h3 style="margin-top:40px;">The Chapters of My Life</h3>
+    <ul class="my-life-chapters">
+      <li><a href="/biography/children-of-ranao/">The Children of Ranao</a></li>
+      <li><a href="/biography/awakening-leadership/">Awakening Leadership</a></li>
+      <li><a href="/biography/msu-and-manila/">MSU Years and the Road to Manila</a></li>
+      <li><a href="/biography/public-service/">A Life in Public Service</a></li>
+      <li><a href="/biography/jeddah-years/">The Jeddah Years</a></li>
+      <li><a href="/biography/ehajj/">Returning Home and eHajj</a></li>
+      <li><a href="/biography/heritage-and-legacy/">Heritage, Memory and Legacy</a></li>
+    </ul>
+  {% else %}
+    <p>{{ item.content }}</p>
+    <p style="margin-top:25px;">
+      This section is being developed as part of our ongoing family digital heritage project.
+    </p>
+  {% endif %}
 </section>
