@@ -6,77 +6,71 @@
   <meta name="description" content="The personal and family digital heritage of Ashary Tamano. Preserving our history, celebrating our heritage, and building something meaningful for future generations.">
   <title>{{ title }} | Ashary Tamano Digital Heritage</title>
   <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/my-life-nav.css">
   <link rel="icon" href="/assets/images/favicon.png">
 </head>
 <body>
-
   <header class="site-header">
     <div class="header-inner">
       <a href="/" class="site-brand">
         <span class="brand-name">ASHARY TAMANO</span>
         <span class="brand-tagline">PERSONAL & FAMILY DIGITAL HERITAGE</span>
       </a>
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-navigation">☰</button>
 
-      <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-navigation">
-        ☰
-      </button>
+      <nav class="primary-nav" id="primary-navigation" aria-label="Main navigation">
+        <a href="/">Home</a>
+        <div class="nav-dropdown">
+          <div class="nav-dropdown-heading">
+            <a href="/biography/" aria-haspopup="true">My Life</a>
+            <button class="dropdown-toggle" type="button" aria-label="Open My Life submenu" aria-expanded="false" aria-controls="my-life-submenu"><span aria-hidden="true">▾</span></button>
+          </div>
+          <div class="dropdown-menu" id="my-life-submenu">
+            <a href="/biography/">My Life Overview</a>
+            <a href="/biography/children-of-ranao/">The Children of Ranao</a>
+            <a href="/biography/awakening-leadership/">Awakening Leadership</a>
+            <a href="/biography/msu-and-manila/">MSU Years and the Road to Manila</a>
+            <a href="/biography/public-service/">A Life in Public Service</a>
+            <a href="/biography/jeddah-years/">The Jeddah Years</a>
+            <a href="/biography/ehajj/">Returning Home and eHajj</a>
+            <a href="/biography/heritage-and-legacy/">Heritage, Memory and Legacy</a>
+            <a class="dropdown-featured-link" href="/the-road-from-ranao/">The Road from Ranao</a>
+          </div>
+        </div>
 
-<nav class="primary-nav" id="primary-navigation" aria-label="Main navigation">
-  <a href="/">Home</a>
-  <a href="/biography/">My Life</a>
+        <div class="nav-dropdown">
+          <div class="nav-dropdown-heading">
+            <a href="/salsila/" aria-haspopup="true">Salsila</a>
+            <button class="dropdown-toggle" type="button" aria-label="Open SALSILA submenu" aria-expanded="false" aria-controls="salsila-submenu"><span aria-hidden="true">▾</span></button>
+          </div>
+          <div class="dropdown-menu" id="salsila-submenu">
+            <a href="/salsila/">Salsila Overview</a>
+            <a href="/salsila/families/">Family Genealogies</a>
+            <a href="/salsila/connected-families/">Connected Families</a>
+            <a href="/salsila/ancestral-lineages/">Ancestral Lineages</a>
+            <a href="/salsila/family-branches/">Family Branches</a>
+            <a href="/salsila/historical-records/">Historical Records</a>
+          </div>
+        </div>
+        <a href="/archives/">Archives</a>
+        <a href="/writings/">Writings</a>
+        <a href="/projects/">Projects</a>
+      </nav>
 
-  <div class="nav-dropdown">
-    <div class="nav-dropdown-heading">
-      <a href="/salsila/" aria-haspopup="true">Salsila</a>
-      <button class="dropdown-toggle" type="button"
-        aria-label="Open SALSILA submenu"
-        aria-expanded="false"
-        aria-controls="salsila-submenu">
-        <span aria-hidden="true">▾</span>
-      </button>
-    </div>
-    <div class="dropdown-menu" id="salsila-submenu">
-      <a href="/salsila/">Salsila Overview</a>
-      <a href="/salsila/families/">Family Genealogies</a>
-      <a href="/salsila/connected-families/">Connected Families</a>
-      <a href="/salsila/ancestral-lineages/">Ancestral Lineages</a>
-      <a href="/salsila/family-branches/">Family Branches</a>
-      <a href="/salsila/historical-records/">Historical Records</a>
-    </div>
-  </div>
-
-  <a href="/archives/">Archives</a>
-  <a href="/writings/">Writings</a>
-  <a href="/projects/">Projects</a>
-</nav>
-
-<form class="header-search" action="/search/" method="get" role="search">
-  <input
-    type="search"
-    name="q"
-    placeholder="Search..."
-    aria-label="Search the heritage repository"
-  >
-  <button type="submit" aria-label="Submit search">
-    &#9906;
-  </button>
-</form>
-
+      <form class="header-search" action="/search/" method="get" role="search">
+        <input type="search" name="q" placeholder="Search..." aria-label="Search the heritage repository">
+        <button type="submit" aria-label="Submit search">&#9906;</button>
+      </form>
     </div>
   </header>
-
-  <main>
-    {{ content | safe }}
-  </main>
-
+  <main>{{ content | safe }}</main>
   <footer class="site-footer">
     <div class="footer-inner">
       <h3>ASHARY TAMANO</h3>
       <p>Preserving Our History, Celebrating Our Heritage, and Building Something Meaningful for Future Generations.</p>
-<p class="copyright">© {{ "2026" }} Ashary Tamano. All rights reserved.</p>
+      <p class="copyright">© {{ "2026" }} Ashary Tamano. All rights reserved.</p>
     </div>
   </footer>
-
   <script src="/assets/js/main.js"></script>
 </body>
 </html>

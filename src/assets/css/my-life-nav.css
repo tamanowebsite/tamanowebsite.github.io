@@ -1,0 +1,22 @@
+.nav-dropdown .dropdown-menu {
+  min-width: 275px;
+}
+
+.dropdown-menu .dropdown-featured-link {
+  margin-top: 5px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  color: var(--terracotta);
+  font-weight: bold;
+}
+
+.dropdown-menu .dropdown-featured-link:hover,
+.dropdown-menu .dropdown-featured-link:focus-visible {
+  color: var(--burnt-orange);
+}
+
+@media (max-width: 760px) {
+  .nav-dropdown .dropdown-menu {
+    min-width: 0;
+  }
+}

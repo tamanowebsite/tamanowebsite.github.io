@@ -8,12 +8,13 @@ if (menuToggle && primaryNav) {
   });
 }
 
-const dropdownToggle = document.querySelector(".dropdown-toggle");
-const navDropdown = document.querySelector(".nav-dropdown");
+document.querySelectorAll(".nav-dropdown").forEach((navDropdown) => {
+  const dropdownToggle = navDropdown.querySelector(".dropdown-toggle");
 
-if (dropdownToggle && navDropdown) {
-  dropdownToggle.addEventListener("click", () => {
-    const isOpen = navDropdown.classList.toggle("open");
-    dropdownToggle.setAttribute("aria-expanded", String(isOpen));
-  });
-}
+  if (dropdownToggle) {
+    dropdownToggle.addEventListener("click", () => {
+      const isOpen = navDropdown.classList.toggle("open");
+      dropdownToggle.setAttribute("aria-expanded", String(isOpen));
+    });
+  }
+});
