@@ -75,6 +75,76 @@ const pages = [
     ]
   },
   {
+    url: "/biography/awakening-leadership",
+    title: "Awakening Leadership: Malabang & Tugaya (1967–1972)",
+    heading: "Awakening Leadership: Malabang & Tugaya (1967–1972)",
+    description: "The formative high-school years in Malabang and Tugaya, early leadership, student government, and the scholarship that opened the way to MSU.",
+    chapterNavigation: {
+      previousUrl: "/biography/children-of-ranao/",
+      previousTitle: "Chapter 1: The Children of Ranao",
+      nextUrl: "/biography/msu-and-manila/",
+      nextTitle: "Chapter 3: MSU Years and the Road to Manila"
+    },
+    sections: [
+      {
+        heading: "A New Chapter in Malabang (1967)",
+        paragraphs: [
+          "In 1967, our family moved from Bacolod Grande to Malabang. It was a significant change for a young boy whose world had until then been shaped by the familiar communities around Lake Lanao. Malabang introduced me to a different setting and a wider circle of people.",
+          "I spent my first year of high school at Jamiatul Philippine Al-Islamia. The experience was part of my gradual movement beyond the close surroundings of childhood. I was learning to adjust, to take greater responsibility for myself, and to meet the demands of a new school environment."
+        ]
+      },
+      {
+        heading: "The Return to Tugaya",
+        paragraphs: [
+          "After one year in Malabang, I returned to Tugaya. From 1968 to 1972, I continued my secondary education at Tugaya Institute, now known as MSU-Tugaya.",
+          "Returning to Tugaya brought me closer to familiar ground, but I was no longer simply the child who had left Bacolod Grande. The years of high school became a period of growing independence, wider involvement in school and community activities, and the discovery of responsibilities that would shape my understanding of leadership."
+        ]
+      },
+      {
+        heading: "The First Taste of Leadership",
+        paragraphs: [
+          "My first formal experience of leadership came through the Boy Scouts. During 1967–1968, I served as a Patrol Leader and took part in scouting activities, including regional jamborees.",
+          "Scouting taught me to guide younger members, work with others, observe discipline, and lead by example. It showed me that leadership was not simply about giving instructions. It required responsibility for the group and a willingness to be accountable for one's actions."
+        ]
+      },
+      {
+        heading: "Student Government: Trust Bestowed by Peers",
+        paragraphs: [
+          "At Tugaya Institute, my involvement in student affairs developed further. I was elected Vice President of the Student Government for 1970–1971, then served as President for 1971–1972.",
+          "These responsibilities gave me an early understanding of representation. I had to listen to fellow students, communicate their concerns, and help maintain a balance between order and the interests of the student body. I came to see that an elected position was a trust bestowed by others, not a privilege to be used for oneself."
+        ]
+      },
+      {
+        heading: "The Discipline of the Uniform",
+        paragraphs: [
+          "I also took part in Philippine Military Training, the program later known as the Citizens Army Training (CAT). In 1971, I served as Company Commander. In 1972, I became Corps Commander.",
+          "The responsibilities that came with the uniform demanded discipline, composure, clarity, and a sense of order. They taught me to carry authority carefully and to understand that leadership required both firmness and responsibility."
+        ]
+      },
+      {
+        heading: "Salutatorian of Tugaya Institute",
+        paragraphs: [
+          "In 1972, I completed my secondary education at Tugaya Institute, graduating as Salutatorian.",
+          "The recognition was meaningful, but it also marked the close of a formative period. My years in Malabang and Tugaya had given me opportunities to study, serve, lead, and discover abilities that I had not yet fully understood."
+        ]
+      },
+      {
+        heading: "The Day the Air Itself Spoke My Name",
+        paragraphs: [
+          "When the opportunity came to take the Mindanao State University scholarship examination, our batch traveled to MSU. I took the examination and passed.",
+          "I became the first graduate of Tugaya Institute to pass the examination and receive a full scholarship at MSU. For my family and community, it was a moment of pride. For me, it opened a door to a much wider world, one that would take me from Tugaya to Marawi and eventually to Manila."
+        ]
+      },
+      {
+        heading: "The Boy on the Edge of Destiny",
+        paragraphs: [
+          "The years from Malabang to Tugaya had prepared me for the next stage of my life. School, scouting, student government, and military training had each contributed something to my growing sense of discipline and responsibility.",
+          "I was leaving behind the familiar world of secondary school and preparing to enter Mindanao State University. I could not yet see the full road ahead, but the scholarship had given me the opportunity to take the next step. The journey from Ranao was beginning to widen."
+        ]
+      }
+    ]
+  },
+  {
     url: "/biography/msu-and-manila",
     title: "MSU Years and the Road to Manila",
     heading: "MSU Years, Brotherhood, and the Road to Manila (1972–1978)",
@@ -169,13 +239,7 @@ const pages = [
           "I arrived in Manila as an outsider. But through MBA studies and work at SPDA, I began to see how I could contribute to nation-building. The road from Ranao had only begun to unfold. Ahead lay a deeper immersion into the machinery of government, where policy, politics, and personal conviction would test not only what I had learned, but who I had become."
         ]
       }
-    ],
-    chapterNavigation: {
-      previousUrl: "/biography/msu-and-manila/",
-      previousTitle: "Chapter 3: MSU Years and the Road to Manila",
-      nextUrl: "/biography/public-service/",
-      nextTitle: "Chapter 5: Policy and Governance"
-    }
+    ]
   },
   {
     url: "/biography/first-steps-public-service",
