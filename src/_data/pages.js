@@ -249,7 +249,7 @@ const pages = [
     chapterNavigation: {
       previousUrl: "/biography/msu-and-manila/",
       previousTitle: "Chapter 3: MSU Years and the Road to Manila",
-      nextUrl: "/biography/public-service/",
+      nextUrl: "/biography/policy-and-governance/",
       nextTitle: "Chapter 5: Policy and Governance"
     },
     sections: [
@@ -326,11 +326,11 @@ const pages = [
     ]
   },
   {
-    url: "/biography/public-service",
-    title: "A Life in Public Service",
-    heading: "A Life in Public Service",
-    description: "Policy, planning, institution-building, leadership, and public responsibility.",
-    content: "This part follows Ashary's work in development research and Muslim Filipino governance, including government service, planning and management responsibilities, institutional changes, and his rise to CESO IV. It also recounts the convictions and difficult choices behind his public service."
+    url: "/biography/policy-and-governance",
+    title: "Policy and Governance",
+    heading: "Policy and Governance",
+    description: "Government service, institutional development, planning, and leadership in Muslim Filipino affairs.",
+    content: "This chapter will trace the next phase of my public service, including policy development, institutional responsibilities, and the work of shaping Muslim Filipino governance."
   },
   {
     url: "/biography/jeddah-years",
