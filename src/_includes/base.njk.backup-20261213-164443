@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The personal and family digital heritage of Ashary Tamano. Preserving our history, celebrating our heritage, and building something meaningful for future generations.">
+  <title>{{ title }} | Ashary Tamano Digital Heritage</title>
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/my-life-nav.css">
+  <link rel="icon" href="/assets/images/favicon.png">
+  <link rel="stylesheet" href="/assets/css/editorial-alignment.css">
+  <link rel="stylesheet" href="/assets/css/active-navigation.css">
+  <link rel="stylesheet" href="/assets/css/navigation-enhancements.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="site-brand">
+        <span class="brand-name">ASHARY TAMANO</span>
+        <span class="brand-tagline">PERSONAL & FAMILY DIGITAL HERITAGE</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-navigation">☰</button>
+
+      <nav class="primary-nav" id="primary-navigation" aria-label="Main navigation">
+        <a href="/" class="{% if page.url == '/' %}active{% endif %}">Home</a>
+        <div class="nav-dropdown">
+          <div class="nav-dropdown-heading">
+            <a href="/biography/" class="{% if page.url == '/biography/' or page.url.startsWith('/biography/') or page.url == '/the-road-from-ranao/' %}active{% endif %}" aria-haspopup="true">My Life</a>
+            <button class="dropdown-toggle" type="button" aria-label="Open My Life submenu" aria-expanded="false" aria-controls="my-life-submenu"><span aria-hidden="true">▾</span></button>
+          </div>
+          <div class="dropdown-menu" id="my-life-submenu">
+            <a href="/biography/" class="{% if page.url == '/biography/' %}active{% endif %}">My Life Overview</a>
+            <a href="/biography/children-of-ranao/" class="{% if page.url == '/biography/children-of-ranao/' %}active{% endif %}">The Children of Ranao</a>
+            <a href="/biography/awakening-leadership/" class="{% if page.url == '/biography/awakening-leadership/' %}active{% endif %}">Awakening Leadership</a>
+            <a href="/biography/msu-and-manila/" class="{% if page.url == '/biography/msu-and-manila/' %}active{% endif %}">MSU Years and the Road to Manila</a>
+            <a href="/biography/first-steps-public-service/" class="{% if page.url == '/biography/first-steps-public-service/' %}active{% endif %}">First Steps in Public Service</a>
+            <a href="/biography/jeddah-years/" class="{% if page.url == '/biography/jeddah-years/' %}active{% endif %}">The Jeddah Years</a>
+            <a href="/biography/ehajj/" class="{% if page.url == '/biography/ehajj/' %}active{% endif %}">Returning Home and eHajj</a>
+            <a href="/biography/heritage-and-legacy/" class="{% if page.url == '/biography/heritage-and-legacy/' %}active{% endif %}">Heritage, Memory and Legacy</a>
+            <a class="dropdown-featured-link {% if page.url == '/the-road-from-ranao/' %}active{% endif %}" href="/the-road-from-ranao/">The Road from Ranao</a>
+          </div>
+        </div>
+
+        <div class="nav-dropdown">
+          <div class="nav-dropdown-heading">
+            <a href="/salsila/" class="{% if page.url.startsWith('/salsila/') %}active{% endif %}" aria-haspopup="true">Salsila</a>
+            <button class="dropdown-toggle" type="button" aria-label="Open SALSILA submenu" aria-expanded="false" aria-controls="salsila-submenu"><span aria-hidden="true">▾</span></button>
+          </div>
+          <div class="dropdown-menu" id="salsila-submenu">
+            <a href="/salsila/" class="{% if page.url == '/salsila/' %}active{% endif %}">Salsila Overview</a>
+            <a href="/salsila/families/" class="{% if page.url == '/salsila/families/' %}active{% endif %}">Family Genealogies</a>
+            <a href="/salsila/connected-families/" class="{% if page.url == '/salsila/connected-families/' %}active{% endif %}">Connected Families</a>
+            <a href="/salsila/ancestral-lineages/" class="{% if page.url == '/salsila/ancestral-lineages/' %}active{% endif %}">Ancestral Lineages</a>
+            <a href="/salsila/family-branches/" class="{% if page.url == '/salsila/family-branches/' %}active{% endif %}">Family Branches</a>
+            <a href="/salsila/historical-records/" class="{% if page.url == '/salsila/historical-records/' %}active{% endif %}">Historical Records</a>
+          </div>
+        </div>
+        <a href="/archives/" class="{% if page.url.startsWith('/archives/') %}active{% endif %}">Archives</a>
+        <a href="/writings/" class="{% if page.url.startsWith('/writings/') %}active{% endif %}">Writings</a>
+        <a href="/projects/" class="{% if page.url.startsWith('/projects/') %}active{% endif %}">Projects</a>
+      </nav>
+
+      <form class="header-search" action="/search/" method="get" role="search">
+        <input type="search" name="q" placeholder="Search..." aria-label="Search the heritage repository">
+        <button type="submit" aria-label="Submit search">&#9906;</button>
+      </form>
+    </div>
+  </header>
+  <main>{{ content | safe }}</main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <h3>ASHARY TAMANO</h3>
+      <p>Preserving Our History, Celebrating Our Heritage, and Building Something Meaningful for Future Generations.</p>
+      <p class="copyright">© {{ "2026" }} Ashary Tamano. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top" title="Back to top">
+    <span aria-hidden="true">↑</span>
+    <span class="back-to-top-label">TOP</span>
+  </button>
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>
