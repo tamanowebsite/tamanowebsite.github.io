@@ -1,0 +1,71 @@
+/* =========================================
+   EDITORIAL ALIGNMENT STANDARD
+   Body copy: left-aligned on narrow screens,
+   justified on wider screens. Headings remain
+   independently aligned.
+========================================= */
+
+/* General content sections */
+.intro-section,
+.salsila-intro {
+  text-align: left;
+}
+
+.intro-section h2,
+.intro-section h3,
+.salsila-intro h2,
+.salsila-intro h3 {
+  text-align: left;
+}
+
+/* Main prose blocks */
+.intro-section p,
+.legacy-section .container > p:last-child,
+.salsila-intro p:not(.section-label),
+.page-content p,
+.biography-content p {
+  text-align: justify;
+  text-justify: inter-word;
+  line-height: 1.8;
+}
+
+/* Keep descriptive banner copy readable without centering the text */
+.legacy-section p:last-child {
+  text-align: justify;
+}
+
+/* Card descriptions and informational copy follow the same editorial rule */
+.feature-content p,
+.salsila-card p,
+.salsila-note p,
+.search-result > p:last-child {
+  text-align: justify;
+  line-height: 1.75;
+}
+
+/* Lists, navigation, captions, and data remain naturally left-aligned */
+main ul,
+main ol,
+main li,
+main table,
+main figcaption,
+main .image-caption,
+main .caption {
+  text-align: left;
+}
+
+/* Avoid stretched word spacing on narrow screens */
+@media (max-width: 760px) {
+  .intro-section p,
+  .legacy-section .container > p:last-child,
+  .legacy-section p:last-child,
+  .salsila-intro p:not(.section-label),
+  .page-content p,
+  .biography-content p,
+  .feature-content p,
+  .salsila-card p,
+  .salsila-note p,
+  .search-result > p:last-child {
+    text-align: left;
+  }
+}
