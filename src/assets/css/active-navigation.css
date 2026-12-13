@@ -1,0 +1,24 @@
+/* ACTIVE NAVIGATION INDICATOR
+   Warm Archival Editorial palette: terracotta and deep sepia. */
+
+.primary-nav > a.active,
+.nav-dropdown-heading > a.active {
+  color: #A65335;
+  border-top: 2px solid #A65335;
+  border-bottom: 2px solid #A65335;
+  padding-top: 9px;
+  padding-bottom: 9px;
+}
+
+.dropdown-menu a.active {
+  color: #A65335;
+  font-weight: 700;
+  border-top: 2px solid #A65335;
+  border-bottom: 2px solid #A65335;
+  background: #FBF7F1;
+}
+
+.primary-nav > a.active:hover,
+.nav-dropdown-heading > a.active:hover {
+  color: #603B2E;
+}
