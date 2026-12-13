@@ -41,7 +41,10 @@ eleventyComputed:
       {% endfor %}
     </article>
     <nav class="chapter-pagination" aria-label="Chapter navigation">
-      {% if item.url == "/biography/children-of-ranao" %}
+      {% if item.chapterNavigation %}
+        <a href="{{ item.chapterNavigation.previousUrl }}">← {{ item.chapterNavigation.previousTitle }}</a>
+        <a href="{{ item.chapterNavigation.nextUrl }}">{{ item.chapterNavigation.nextTitle }} →</a>
+      {% elif item.url == "/biography/children-of-ranao" %}
         <a href="/biography/">← My Life Overview</a>
         <a href="/biography/awakening-leadership/">Next Chapter: Awakening Leadership →</a>
       {% elif item.url == "/biography/awakening-leadership" %}

@@ -75,86 +75,101 @@ const pages = [
     ]
   },
   {
-    url: "/biography/awakening-leadership",
-    title: "Awakening Leadership",
-    heading: "Awakening Leadership: Malabang and Tugaya (1967–1972)",
-    description: "The formative years of independence, responsibility, student leadership, discipline, and the scholarship that opened the way to Mindanao State University.",
+    url: "/biography/msu-and-manila",
+    title: "MSU Years and the Road to Manila",
+    heading: "MSU Years, Brotherhood, and the Road to Manila (1972–1978)",
+    description: "University life, campus leadership, brotherhood, graduation, and the first steps toward a career in public service.",
+    chapterNavigation: {
+      previousUrl: "/biography/awakening-leadership/",
+      previousTitle: "Chapter 2: Awakening Leadership",
+      nextUrl: "/biography/public-service/",
+      nextTitle: "Chapter 4: First Steps in Public Service"
+    },
     sections: [
       {
-        heading: "A New Chapter in Malabang",
+        heading: "MSU: Entering a Wider World (1972–1977)",
         paragraphs: [
-          "The boy who once ran barefoot along the quiet paths of Bacolod Grande did not remain a boy for long. In 1967, life shifted once again. My family moved to Malabang, bringing a new environment, a new school, and a wider view of the world around me.",
-          "I enrolled for my first year of high school at Jamiatul Philippine Al-Islamia. It was more structured, more outward-looking, and more demanding than anything I had known before. Malabang felt different: wider and busier, closer to the outer currents of Mindanao. The people spoke with a different rhythm, the streets moved faster, and the classrooms expected more.",
-          "In that newness, something inside me began to awaken. For the first time, I felt the quiet stirring of independence. I was no longer simply a child of Bacolod Grande. I was becoming a young man who had to walk his own path, earn his own place, and build his own name."
+          "In 1972, after hearing that I had passed the MSU scholarship examination, I stepped into a new world: Mindanao State University in Marawi City. I arrived as a first-year college student and as the first graduate of Tugaya Institute to receive a full scholarship at MSU. I carried the pride of my family, the hopes of my community, and the determination to make the most of an opportunity that had opened before me.",
+          "MSU was larger than anything I had known. Its dormitories and classrooms brought together students from different parts of Mindanao. Conversations moved across languages and experiences, and ideas were exchanged beyond the lessons in the classroom. The lake was still nearby, but the world had widened. Childhood was behind me. Adulthood had begun.",
+          "I enrolled in the College of Business Administration and eventually majored in Economics. The classrooms were demanding. Our professors did not simply ask what we knew; they encouraged us to ask why things were the way they were. We studied markets, development, and institutions in a Mindanao still wrestling with inequality and unrest. Education began to feel less like abstract theory and more like a tool for understanding, and eventually transforming, the realities around us.",
+          "My education at MSU did not happen only inside the classroom. It also took shape on parade grounds and drill fields, on debate stages and in contest halls, inside student organizations, and within a brotherhood that would stay with me for life."
         ]
       },
       {
-        heading: "The Return to Tugaya",
+        heading: "Beyond Books: The Life of a Campus Leader",
         paragraphs: [
-          "After a year in Malabang, I returned to Tugaya, this time not as a visiting child but as a student standing on the threshold of maturity. From 1968 to 1972, I continued my high school education at Tugaya Institute, now MSU-Tugaya.",
-          "Though the streets were familiar and the faces known, I was no longer the same boy who had once merely observed life. I walked the corridors of Tugaya Institute with a deeper awareness, sensing that I was being prepared for something greater.",
-          "I felt it in the quiet mornings as I passed the workshops of craftsmen shaping okir designs. I felt it when the wind from the lake whispered through the trees. Tugaya was no longer just my home. It had become my training ground."
+          "My college years were not confined to academics and drills. During my first years at MSU, from 1972 to 1973, I took an active part in extracurricular activities. The campus offered many opportunities for students to develop their abilities and confidence.",
+          "I joined oration and declamation contests, where words had to be carefully chosen and delivered with conviction. Quiz bees and the Battle of the Brains tested our knowledge and quick thinking. Indoor games and activities at the old MSU Social Hall gave students opportunities to build camaraderie and confidence.",
+          "These experiences taught me to think on my feet, speak before an audience, and represent more than myself whenever I stood on stage. They were early rehearsals for the public life that awaited me."
         ]
       },
       {
-        heading: "The First Taste of Leadership",
+        heading: "OBAS: Organizing the Business Administration Students",
         paragraphs: [
-          "Leadership did not come to me with applause. It arrived quietly, almost without announcement, in the form of responsibility. From 1967 to 1968, I was chosen as a Patrol Leader in the Boy Scouts, participating in community activities and regional jamborees.",
-          "The uniform I wore and the duties I carried were not merely decorative. They taught me to guide younger members, act with discipline, lead by example, and remain accountable even when no one was watching.",
-          "Without knowing it, I was already learning one of the most important lessons of my life: leadership is not about a title. It is about character."
+          "By 1976, my involvement in student life took a more formal path. I was elected Vice President of the MSU Organization of Business Administration Students (OBAS). It was an opportunity to help shape the academic and organizational life of business students on campus.",
+          "In OBAS, we organized activities that strengthened academic excellence, fostered unity among business students, and represented our college in broader university affairs.",
+          "Serving as OBAS Vice President sharpened my skills in coordination, planning, and negotiation. It showed me that leadership within an institution is about making systems work, not only for oneself but for many."
         ]
       },
       {
-        heading: "Student Government: Trust Bestowed by Peers",
+        heading: "Alpha Phi Omega: Brotherhood in Service",
         paragraphs: [
-          "By 1970–1971, my classmates entrusted me with greater responsibility. I was elected Vice President of the Student Government of Tugaya Institute, my first formal leadership role given not by teachers or institutions, but by my own peers.",
-          "The following school year, 1971–1972, I was elected again, this time as Student Government President. That trust humbled me. To lead students was not simply to stand before them. It meant listening to their concerns, representing their voices, defending their rights, and balancing order with compassion.",
-          "It was here that I came to understand that authority is not domination. Authority is trust given by others, and that trust, once given, must be honored with integrity."
+          "Also in 1976, I made a decision that would influence not only my college life but the rest of my journey. I joined Alpha Phi Omega (APO), a service fraternity built on three cardinal principles: Leadership, Friendship, and Service.",
+          "It was in APO that much of my earlier training in Scouting, student government, ROTC, and organizational work found a spiritual home. APO called for more than fellowship. It called for serving communities, helping organize events, supporting university and civic activities, and learning to work with people of different backgrounds while upholding a shared code of honor.",
+          "APO was not simply a social group. It was a formative brotherhood. Through it, I saw how leadership, friendship, and service could be blended into one continuous way of life. That pattern would echo throughout my later years in government and development work."
         ]
       },
       {
-        heading: "The Discipline of the Uniform",
+        heading: "Graduation: Ready and Not Ready (1977)",
         paragraphs: [
-          "Alongside student leadership was an even sterner teacher: Philippine Military Training, now known as CAT. In 1971, I was appointed Company Commander, entrusted with leading my fellow cadets in drills, discipline, and conduct. In 1972, I was promoted to Corps Commander, carrying responsibility for a larger body of students.",
-          "Under the scorching sun and through long hours of formation, I learned clarity in command, composure under pressure, order in the midst of confusion, and courage without arrogance.",
-          "The synchronized footsteps of the corps, the sharp commands, and the unwavering stances were more than military exercises. They were shaping my inner backbone. The boy once cooled by the lake breeze was being forged by discipline and structure."
+          "By 1977, my years at MSU drew to a close. I completed my degree in Business Administration, major in Economics.",
+          "At graduation, I felt two things at once. I was ready because MSU had given me a strong academic foundation, leadership experience, and a deeper understanding of society. Yet I was not fully ready, because I knew that the world beyond Marawi moved differently: faster, harsher, and with less familiarity.",
+          "I carried with me the values of my Maranao upbringing: respect, restraint, faith, and dignity. I also carried the skills developed through student leadership and fraternity life. Still, I knew that the real testing ground lay ahead."
         ]
       },
       {
-        heading: "Salutatorian of Tugaya Institute",
+        heading: "First Steps into the Professional World: PNB MSU Marawi Branch",
         paragraphs: [
-          "Through this union of discipline and dedication came a moment of culmination. In 1972, I graduated from Tugaya Institute as Salutatorian.",
-          "It was an honor not only for me, but also for my family, my teachers, and the entire community of Tugaya. The small town that had shaped me now looked upon me with pride, and I carried Tugaya in my heart wherever I would go.",
-          "Yet, as significant as that moment was, the most unforgettable memory was still to come."
+          "After graduation, I took my first job at the Philippine National Bank (PNB), MSU Marawi Branch. For a young graduate, it was a respectable and promising beginning.",
+          "Inside the bank, I encountered a different kind of discipline: the discipline of numbers, records, and procedures. Each day demanded precision. I learned that a misplaced figure could undo an entire day's work, that processes mattered as much as results, and that customers remembered not only how efficiently they were served but also how sincerely.",
+          "Banking trained me in accuracy, consistency, and accountability. The experience was valuable. Yet, as the days passed, something inside me grew restless. I respected the work, but my heart was being drawn toward planning, development, and public service. I wanted to take part in decisions that could shape communities, not only balance accounts.",
+          "PNB taught me an important truth: sometimes, the first job is not the destination. It is the mirror that shows us where we truly belong."
         ]
       },
       {
-        heading: "The Day the Air Itself Spoke My Name",
+        heading: "A Bold Decision: Leaving Lanao for Manila (1978)",
         paragraphs: [
-          "After graduation, our batch traveled to Mindanao State University in Marawi City to take the competitive MSU Scholarship Examination. Students from all over Mindanao gathered there, each carrying a different dream and a different prayer.",
-          "Then the days passed, and life returned to its normal pace. One afternoon, while I was playing basketball with my friends, I saw someone running toward me, breathless, eyes wide, and hands waving urgently.",
-          "“Ashary! Your name... your name was on the radio! You passed the MSU scholarship exam!”",
-          "For a moment, the world stood still. Out of all the graduates of Tugaya Institute, I alone had passed. More than that, I had become the first Tugaya Institute graduate to be granted a full scholarship at MSU.",
-          "My name had travelled through the airwaves, across the very lands where I had once walked barefoot as a child of Ranao. In that moment, the lake that shaped my childhood, the discipline of Tugaya, the prayers of my parents, the guidance of my teachers, and the quiet will growing within me seemed to come together.",
-          "It was more than joy. It was confirmation. A door had opened, and beyond that door was a world larger than I had ever imagined."
+          "After only a few months at the bank, I made a difficult but decisive choice. I resigned from PNB. I left Marawi and Lanao, and traveled to Manila.",
+          "Manila seemed, in many ways, the opposite of the world I had known: noisy, crowded, and relentlessly moving, with glaring contrasts between wealth and poverty. It was a place where anonymity was the norm, and no one knew your name or story unless you proved yourself.",
+          "For someone raised in Bacolod Grande, Tugaya, Malabang, and Marawi, Manila was unsettling. But it was also rich with possibilities."
         ]
       },
       {
-        heading: "The Boy on the Edge of Destiny",
+        heading: "Manila and the MBA: Learning a New Language of Power",
         paragraphs: [
-          "I was still standing in Tugaya, still under its sky, still breathing its air. But in my heart, I had already stepped beyond it.",
-          "Ahead of me lay Mindanao State University, the wider world of ideas, leadership, and new responsibilities, and eventually Manila, Jeddah, and a life of service to the people I carried in my blood.",
-          "For now, I was still a young Maranao son of Ranao. But the path had unfolded, and I was finally ready to walk it."
+          "In 1978, I enrolled in the Master of Business Administration (MBA) program at Philippine Christian University (PCU). The classroom was different from MSU. I studied alongside young professionals from the private sector, people already working in government agencies, and ambitious individuals seeking to advance in corporate and public institutions.",
+          "The environment pushed me to expand my thinking. Discussions moved beyond theory into the realities of policy, management, and governance. I learned to think in systems, seeing how different parts of an institution affect one another. I began to understand policy analysis and how decisions ripple through communities, as well as the dynamic relationship between public institutions and economic development.",
+          "I also came to understand that leadership is not only technical. It carries a moral responsibility. Manila was no longer just a physical place. It became a training ground for a new kind of service."
+        ]
+      },
+      {
+        heading: "SPDA: Finding Purpose in Public Service",
+        paragraphs: [
+          "Later in 1978, while continuing my MBA studies, I joined the Southern Philippines Development Administration (SPDA), initially as a Researcher. For the first time, I was part of an organization directly involved in the socioeconomic development of Mindanao. It felt as if the road had curved and brought me back to my roots, this time from the vantage point of policy and planning.",
+          "Within six months, I was promoted to Research Assistant. The promotion affirmed that I was moving in the right direction.",
+          "Those early years at SPDA taught me that public service required both competence and integrity; research must not end on paper but should inform real decisions; development work demanded an understanding of the people affected by policies; and leadership often began long before anyone received a formal title.",
+          "In Manila, far from Lanao, I found my calling more clearly: to serve in government, help build institutions, and bring the voice and perspective of Muslim Filipinos into spaces where they were often forgotten or misunderstood."
+        ]
+      },
+      {
+        heading: "Looking Back: From Campus to Capital",
+        paragraphs: [
+          "Looking back, the years from MSU to Manila, from 1972 to 1978, were not simply a sequence of events. They were a turning point.",
+          "I entered MSU as a young scholar from Tugaya, shaped by the lake, my clan, and my faith. I left as a graduate seasoned by student leadership, the brotherhood of APO, and the demands of campus life.",
+          "I arrived in Manila as an outsider. But through MBA studies and work at SPDA, I began to see how I could contribute to nation-building. The road from Ranao had only begun to unfold. Ahead lay a deeper immersion into the machinery of government, where policy, politics, and personal conviction would test not only what I had learned, but who I had become."
         ]
       }
     ]
-  },
-  {
-    url: "/biography/msu-and-manila",
-    title: "MSU Years and the Road to Manila",
-    heading: "MSU Years, Brotherhood, and the Road to Manila",
-    description: "University life, economics, campus leadership, brotherhood, and first steps into professional life.",
-    content: "At Mindanao State University in Marawi, Ashary studied business administration with a major in Economics. Campus organizations, student activities, Alpha Phi Omega, graduation, and the decision to pursue opportunities in Manila broadened his horizons."
   },
   {
     url: "/biography/public-service",
