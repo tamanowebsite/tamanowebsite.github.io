@@ -42,14 +42,32 @@ eleventyComputed:
     </article>
     <nav class="chapter-pagination" aria-label="Chapter navigation">
       {% if item.chapterNavigation %}
-        <a href="{{ item.chapterNavigation.previousUrl }}">← {{ item.chapterNavigation.previousTitle }}</a>
-        <a href="{{ item.chapterNavigation.nextUrl }}">{{ item.chapterNavigation.nextTitle }} →</a>
+        <a class="chapter-pagination-link chapter-pagination-previous" href="{{ item.chapterNavigation.previousUrl }}">
+          <span class="chapter-pagination-direction">← Previous Chapter</span>
+          <span class="chapter-pagination-title">{{ item.chapterNavigation.previousTitle }}</span>
+        </a>
+        <a class="chapter-pagination-link chapter-pagination-next" href="{{ item.chapterNavigation.nextUrl }}">
+          <span class="chapter-pagination-direction">Next Chapter →</span>
+          <span class="chapter-pagination-title">{{ item.chapterNavigation.nextTitle }}</span>
+        </a>
       {% elif item.url == "/biography/children-of-ranao" %}
-        <a href="/biography/">← My Life Overview</a>
-        <a href="/biography/awakening-leadership/">Next Chapter: Awakening Leadership →</a>
+        <a class="chapter-pagination-link chapter-pagination-previous" href="/biography/">
+          <span class="chapter-pagination-direction">← Previous</span>
+          <span class="chapter-pagination-title">My Life Overview</span>
+        </a>
+        <a class="chapter-pagination-link chapter-pagination-next" href="/biography/awakening-leadership/">
+          <span class="chapter-pagination-direction">Next Chapter →</span>
+          <span class="chapter-pagination-title">Awakening Leadership</span>
+        </a>
       {% elif item.url == "/biography/awakening-leadership" %}
-        <a href="/biography/children-of-ranao/">← Previous Chapter: The Children of Ranao</a>
-        <a href="/biography/msu-and-manila/">Next Chapter: MSU Years and the Road to Manila →</a>
+        <a class="chapter-pagination-link chapter-pagination-previous" href="/biography/children-of-ranao/">
+          <span class="chapter-pagination-direction">← Previous Chapter</span>
+          <span class="chapter-pagination-title">The Children of Ranao</span>
+        </a>
+        <a class="chapter-pagination-link chapter-pagination-next" href="/biography/msu-and-manila/">
+          <span class="chapter-pagination-direction">Next Chapter →</span>
+          <span class="chapter-pagination-title">MSU Years and the Road to Manila</span>
+        </a>
       {% endif %}
     </nav>
   {% else %}
