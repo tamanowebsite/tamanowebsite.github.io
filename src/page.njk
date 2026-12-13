@@ -18,26 +18,37 @@ eleventyComputed:
 </section>
 
 <section class="intro-section container">
-  <h2>{{ item.title }}</h2>
-  {% if item.url == "/biography" %}
-    {% for paragraph in item.content.split("\n\n") %}
+  {% if item.sections %}
+    <article class="chapter-content">
+      {% for section in item.sections %}
+        <section class="chapter-section">
+          <h2>{{ section.heading }}</h2>
+          {% for paragraph in section.paragraphs %}
+            <p>{{ paragraph }}</p>
+          {% endfor %}
+          {% if section.generations %}
+            <div class="genealogy-list">
+              {% for generation in section.generations %}
+                <div class="genealogy-generation">
+                  <h3>{{ generation.label }}</h3>
+                  <p>{{ generation.names }}</p>
+                </div>
+              {% endfor %}
+            </div>
+          {% endif %}
+          {% if section.closing %}<p>{{ section.closing }}</p>{% endif %}
+        </section>
+      {% endfor %}
+    </article>
+    <nav class="chapter-pagination" aria-label="Chapter navigation">
+      <a href="/biography/">← My Life Overview</a>
+      <a href="/biography/awakening-leadership/">Next Chapter: Awakening Leadership →</a>
+    </nav>
+  {% else %}
+    <h2>{{ item.title }}</h2>
+    {% for paragraph in item.content | split("\n\n") %}
       <p>{{ paragraph }}</p>
     {% endfor %}
-    <p style="margin-top:25px;"><a href="/the-road-from-ranao/">Read the complete memoir, The Road from Ranao</a></p>
-    <h3 style="margin-top:40px;">The Chapters of My Life</h3>
-    <ul class="my-life-chapters">
-      <li><a href="/biography/children-of-ranao/">The Children of Ranao</a></li>
-      <li><a href="/biography/awakening-leadership/">Awakening Leadership</a></li>
-      <li><a href="/biography/msu-and-manila/">MSU Years and the Road to Manila</a></li>
-      <li><a href="/biography/public-service/">A Life in Public Service</a></li>
-      <li><a href="/biography/jeddah-years/">The Jeddah Years</a></li>
-      <li><a href="/biography/ehajj/">Returning Home and eHajj</a></li>
-      <li><a href="/biography/heritage-and-legacy/">Heritage, Memory and Legacy</a></li>
-    </ul>
-  {% else %}
-    <p>{{ item.content }}</p>
-    <p style="margin-top:25px;">
-      This section is being developed as part of our ongoing family digital heritage project.
-    </p>
+    <p style="margin-top:25px;">This section is being developed as part of our ongoing family digital heritage project.</p>
   {% endif %}
 </section>
