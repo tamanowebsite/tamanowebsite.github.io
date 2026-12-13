@@ -41,8 +41,13 @@ eleventyComputed:
       {% endfor %}
     </article>
     <nav class="chapter-pagination" aria-label="Chapter navigation">
-      <a href="/biography/">← My Life Overview</a>
-      <a href="/biography/awakening-leadership/">Next Chapter: Awakening Leadership →</a>
+      {% if item.url == "/biography/children-of-ranao" %}
+        <a href="/biography/">← My Life Overview</a>
+        <a href="/biography/awakening-leadership/">Next Chapter: Awakening Leadership →</a>
+      {% elif item.url == "/biography/awakening-leadership" %}
+        <a href="/biography/children-of-ranao/">← Previous Chapter: The Children of Ranao</a>
+        <a href="/biography/msu-and-manila/">Next Chapter: MSU Years and the Road to Manila →</a>
+      {% endif %}
     </nav>
   {% else %}
     <h2>{{ item.title }}</h2>
