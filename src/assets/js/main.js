@@ -18,3 +18,20 @@ document.querySelectorAll(".nav-dropdown").forEach((navDropdown) => {
     });
   }
 });
+
+
+// BACK TO TOP BUTTON
+const backToTop = document.querySelector('.back-to-top');
+
+if (backToTop) {
+  const updateBackToTop = () => {
+    backToTop.classList.toggle('visible', window.scrollY > 350);
+  };
+
+  window.addEventListener('scroll', updateBackToTop, { passive: true });
+  updateBackToTop();
+
+  backToTop.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+}
