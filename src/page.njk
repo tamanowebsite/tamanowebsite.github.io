@@ -40,41 +40,51 @@ eleventyComputed:
         </section>
       {% endfor %}
     </article>
-    <nav class="chapter-pagination" aria-label="Chapter navigation">
-      {% if item.chapterNavigation %}
-        <a class="chapter-pagination-link chapter-pagination-previous" href="{{ item.chapterNavigation.previousUrl }}">
-          <span class="chapter-pagination-direction">← Previous Chapter</span>
-          <span class="chapter-pagination-title">{{ item.chapterNavigation.previousTitle }}</span>
-        </a>
-        <a class="chapter-pagination-link chapter-pagination-next" href="{{ item.chapterNavigation.nextUrl }}">
-          <span class="chapter-pagination-direction">Next Chapter →</span>
-          <span class="chapter-pagination-title">{{ item.chapterNavigation.nextTitle }}</span>
-        </a>
-      {% elif item.url == "/biography/children-of-ranao" %}
-        <a class="chapter-pagination-link chapter-pagination-previous" href="/biography/">
-          <span class="chapter-pagination-direction">← Previous</span>
-          <span class="chapter-pagination-title">My Life Overview</span>
-        </a>
-        <a class="chapter-pagination-link chapter-pagination-next" href="/biography/awakening-leadership/">
-          <span class="chapter-pagination-direction">Next Chapter →</span>
-          <span class="chapter-pagination-title">Awakening Leadership</span>
-        </a>
-      {% elif item.url == "/biography/awakening-leadership" %}
-        <a class="chapter-pagination-link chapter-pagination-previous" href="/biography/children-of-ranao/">
-          <span class="chapter-pagination-direction">← Previous Chapter</span>
-          <span class="chapter-pagination-title">The Children of Ranao</span>
-        </a>
-        <a class="chapter-pagination-link chapter-pagination-next" href="/biography/msu-and-manila/">
-          <span class="chapter-pagination-direction">Next Chapter →</span>
-          <span class="chapter-pagination-title">MSU Years and the Road to Manila</span>
-        </a>
-      {% endif %}
-    </nav>
   {% else %}
     <h2>{{ item.title }}</h2>
     {% for paragraph in item.content | split("\n\n") %}
       <p>{{ paragraph }}</p>
     {% endfor %}
     <p style="margin-top:25px;">This section is being developed as part of our ongoing family digital heritage project.</p>
+  {% endif %}
+
+  {% if item.chapterNavigation or item.url == "/biography/children-of-ranao" or item.url == "/biography/awakening-leadership" %}
+    <nav class="chapter-pagination" aria-label="Chapter navigation">
+
+      {% if item.chapterNavigation and item.chapterNavigation.previousUrl %}
+        <a class="chapter-pagination-link chapter-pagination-previous" href="{{ item.chapterNavigation.previousUrl }}">
+          <span class="chapter-pagination-direction">← Previous Chapter</span>
+          <span class="chapter-pagination-title">{{ item.chapterNavigation.previousTitle }}</span>
+        </a>
+      {% elif item.url == "/biography/children-of-ranao" %}
+        <a class="chapter-pagination-link chapter-pagination-previous" href="/biography/">
+          <span class="chapter-pagination-direction">← Previous</span>
+          <span class="chapter-pagination-title">My Life Overview</span>
+        </a>
+      {% elif item.url == "/biography/awakening-leadership" %}
+        <a class="chapter-pagination-link chapter-pagination-previous" href="/biography/children-of-ranao/">
+          <span class="chapter-pagination-direction">← Previous Chapter</span>
+          <span class="chapter-pagination-title">The Children of Ranao</span>
+        </a>
+      {% endif %}
+
+      {% if item.chapterNavigation and item.chapterNavigation.nextUrl %}
+        <a class="chapter-pagination-link chapter-pagination-next" href="{{ item.chapterNavigation.nextUrl }}">
+          <span class="chapter-pagination-direction">Next Chapter →</span>
+          <span class="chapter-pagination-title">{{ item.chapterNavigation.nextTitle }}</span>
+        </a>
+      {% elif item.url == "/biography/children-of-ranao" %}
+        <a class="chapter-pagination-link chapter-pagination-next" href="/biography/awakening-leadership/">
+          <span class="chapter-pagination-direction">Next Chapter →</span>
+          <span class="chapter-pagination-title">Awakening Leadership</span>
+        </a>
+      {% elif item.url == "/biography/awakening-leadership" %}
+        <a class="chapter-pagination-link chapter-pagination-next" href="/biography/msu-and-manila/">
+          <span class="chapter-pagination-direction">Next Chapter →</span>
+          <span class="chapter-pagination-title">MSU Years and the Road to Manila</span>
+        </a>
+      {% endif %}
+
+    </nav>
   {% endif %}
 </section>
