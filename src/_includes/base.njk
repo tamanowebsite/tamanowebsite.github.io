@@ -3,8 +3,27 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="The personal and family digital heritage of Ashary Tamano. Preserving our history, celebrating our heritage, and building something meaningful for future generations.">
-  <title>{{ title }} | Ashary Tamano Digital Heritage</title>
+
+{% set seoDescription = "The personal and family digital heritage of Ashary Tamano. Preserving our history, celebrating our heritage, and building something meaningful for future generations." %}
+
+{% if item is defined and item.description %}
+  {% set seoDescription = item.description %}
+{% elif page.url == "/salsila/" %}
+  {% set seoDescription = "Explore the SALSILA collection of family genealogies, ancestral lineages, connected families, and historical records preserved across generations." %}
+{% elif page.url == "/search/" %}
+  {% set seoDescription = "Search the Tamano Digital Heritage repository for biographies, family history, ancestral records, writings, and digital heritage projects." %}
+{% endif %}
+
+<meta name="description" content="{{ seoDescription }}">
+{% if page.url == "/" %}
+  <title>{{ title }}</title>
+{% else %}
+  <title>{{ title }} | Tamano Digital Heritage</title>
+{% endif %}
+<link rel="canonical" href="https://tamanowebsite.github.io{{ page.url }}">
+{% if page.url == "/search/" %}
+  <meta name="robots" content="noindex, follow">
+{% endif %}
 
 {% if page.url == "/" %}
   <!-- HOMEPAGE OPEN GRAPH METADATA -->
@@ -25,6 +44,28 @@
   <meta name="twitter:description" content="Preserving our history, celebrating our heritage, and building a meaningful family legacy for future generations.">
   <meta name="twitter:image" content="https://tamanowebsite.github.io/assets/images/og-cover.png">
 {% endif %}
+
+
+{% if page.url != "/" %}
+  <!-- GENERAL OPEN GRAPH METADATA -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tamano Digital Heritage">
+  <meta property="og:title" content="{{ title }} | Tamano Digital Heritage">
+  <meta property="og:description" content="{{ seoDescription }}">
+  <meta property="og:url" content="https://tamanowebsite.github.io{{ page.url }}">
+  <meta property="og:image" content="https://tamanowebsite.github.io/assets/images/og-cover.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+
+  <!-- GENERAL TWITTER/X METADATA -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ title }} | Tamano Digital Heritage">
+  <meta name="twitter:description" content="{{ seoDescription }}">
+  <meta name="twitter:image" content="https://tamanowebsite.github.io/assets/images/og-cover.png">
+{% endif %}
+
   <link rel="stylesheet" href="/assets/css/style.css">
   <link rel="stylesheet" href="/assets/css/my-life-nav.css">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
