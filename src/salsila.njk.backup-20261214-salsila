@@ -1,0 +1,74 @@
+---
+layout: base.njk
+title: SALSILA
+permalink: /salsila/index.html
+---
+
+<section class="salsila-hero">
+  <div class="container salsila-hero-content">
+    <p class="section-label">TAMANO DIGITAL HERITAGE COLLECTION</p>
+    <h1>SALSILA</h1>
+    <p class="salsila-lead">Preserving family genealogies, ancestral lineages, and the stories that connect generations.</p>
+    <a class="salsila-hero-link" href="/salsila/families/">Explore Family Genealogies</a>
+  </div>
+</section>
+
+<section class="salsila-intro container">
+  <p class="section-label">A LIVING GENEALOGICAL REPOSITORY</p>
+  <h2>Many Families. Interconnected Histories.</h2>
+  <p>This collection brings together the salsila of connected families and the historical materials that help explain their lineages. It is intended to preserve each family's record while making documented relationships easier to explore.</p>
+  <p>Genealogical accounts will retain their original names and terminology. Where sources differ, those differences will be identified rather than silently reconciled. A connection will be presented as documented only when the available source material supports it.</p>
+</section>
+
+<section class="salsila-directory">
+  <div class="container">
+    <div class="section-heading">
+      <p class="section-label">EXPLORE THE COLLECTION</p>
+      <h2>Inside the SALSILA Repository</h2>
+    </div>
+
+    <div class="salsila-grid">
+      <a class="salsila-card" href="/salsila/families/">
+        <span class="salsila-card-number">01</span>
+        <h3>Family Genealogies</h3>
+        <p>Browse the individual salsila and family records in the collection.</p>
+        <span class="salsila-card-link">Browse families →</span>
+      </a>
+
+      <a class="salsila-card" href="/salsila/connected-families/">
+        <span class="salsila-card-number">02</span>
+        <h3>Connected Families</h3>
+        <p>Explore relationships between families when supported by genealogical sources.</p>
+        <span class="salsila-card-link">Explore connections →</span>
+      </a>
+
+      <a class="salsila-card" href="/salsila/ancestral-lineages/">
+        <span class="salsila-card-number">03</span>
+        <h3>Ancestral Lineages</h3>
+        <p>Follow ancestors and generational sequences preserved in the records.</p>
+        <span class="salsila-card-link">View lineages →</span>
+      </a>
+
+      <a class="salsila-card" href="/salsila/family-branches/">
+        <span class="salsila-card-number">04</span>
+        <h3>Family Branches</h3>
+        <p>Navigate descendant branches and their place within a family lineage.</p>
+        <span class="salsila-card-link">Explore branches →</span>
+      </a>
+
+      <a class="salsila-card" href="/salsila/historical-records/">
+        <span class="salsila-card-number">05</span>
+        <h3>Historical Records</h3>
+        <p>Access original salsila manuscripts, scans, and supporting references.</p>
+        <span class="salsila-card-link">View records →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="salsila-note">
+  <div class="container">
+    <h2>Preserving the Record, Respecting the Sources</h2>
+    <p>Family histories are valuable records of identity and connection. This repository will distinguish original documents, recorded genealogies, oral family traditions, and relationships that still require further verification.</p>
+  </div>
+</section>

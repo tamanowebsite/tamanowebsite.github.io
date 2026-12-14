@@ -111,20 +111,7 @@
             <a class="dropdown-featured-link {% if page.url == '/the-road-from-ranao/' %}active{% endif %}" href="/the-road-from-ranao/">The Road from Ranao</a>
           </div>
         </div>
-
-        <div class="nav-dropdown">
-          <div class="nav-dropdown-heading">
-            <a href="/salsila/" class="{% if page.url.startsWith('/salsila/') %}active{% endif %}" aria-haspopup="true">Salsila</a>
-            <button class="dropdown-toggle" type="button" aria-label="Open SALSILA submenu" aria-expanded="false" aria-controls="salsila-submenu"><span aria-hidden="true">▾</span></button>
-          </div>
-          <div class="dropdown-menu" id="salsila-submenu">
-            <a href="/salsila/" class="{% if page.url == '/salsila/' %}active{% endif %}">Salsila Overview</a>
-            <a href="/salsila/families/" class="{% if page.url == '/salsila/families/' %}active{% endif %}">Family Genealogies</a>
-            <a href="/salsila/connected-families/" class="{% if page.url == '/salsila/connected-families/' %}active{% endif %}">Connected Families</a>
-            <a href="/salsila/ancestral-lineages/" class="{% if page.url == '/salsila/ancestral-lineages/' %}active{% endif %}">Ancestral Lineages</a>
-            <a href="/salsila/family-branches/" class="{% if page.url == '/salsila/family-branches/' %}active{% endif %}">Family Branches</a>
-            <a href="/salsila/historical-records/" class="{% if page.url == '/salsila/historical-records/' %}active{% endif %}">Historical Records</a>
-          </div>
+        <a href="/salsila/" class="{% if page.url.startsWith('/salsila/') %}active{% endif %}">Salsila</a>
         </div>
         <a href="/archives/" class="{% if page.url.startsWith('/archives/') %}active{% endif %}">Archives</a>
         <a href="/writings/" class="{% if page.url.startsWith('/writings/') %}active{% endif %}">Writings</a>
