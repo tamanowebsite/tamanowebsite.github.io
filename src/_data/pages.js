@@ -357,193 +357,411 @@ const pages = [
     ],
   },
 
-{
-  url: "/biography/policy-and-governance",
-  title: "Policy and Governance",
-  heading: "Policy and Governance: PCRDSP to OCIA",
-  description:
-    "The years of policy development, rural development planning, and the beginning of my service in Muslim Filipino governance.",
-  chapterNavigation: {
-    previousUrl: "/biography/first-steps-public-service/",
-    previousTitle: "Chapter 4: First Steps in Public Service"
+  {
+    url: "/biography/policy-and-governance",
+    title: "Policy and Governance",
+    heading: "Policy and Governance: PCRDSP to OCIA",
+    description:
+      "The years of policy development, rural development planning, and the beginning of my service in Muslim Filipino governance.",
+    chapterNavigation: {
+      previousUrl: "/biography/first-steps-public-service/",
+      previousTitle: "Chapter 4: First Steps in Public Service",
+    },
+    sections: [
+      {
+        heading: "Where Policy Meets the Realities of Rural Communities",
+        paragraphs: [
+          "Moving from SPDA into the Philippine Center for Rural Development Studies Program (PCRDSP) and later the Office of the Commissioner for Islamic Affairs (OCIA) marked a decisive turn in my career. If SPDA gave me technical grounding and PhilPA exposed me to administrative processes, PCRDSP and OCIA placed me directly where my identity and professional purpose converged: serving the needs of Muslim Filipinos at the national level.",
+          "When I joined PCRDSP, I began seeing policy work not just as research outputs but as a bridge between planning tables and the daily struggles of communities. The focus on rural development widened my understanding of why certain regions lagged behind, how political decisions shaped local outcomes, why development required patience and consistent follow-through, and how communities responded differently depending on their culture and identity.",
+          "PCRDSP taught me that policy must be both technically sound and socially grounded. A beautifully written program is meaningless if it does not touch the lived realities of the people it intends to serve.",
+        ],
+      },
+      {
+        heading: "PCRDSP: Strengthening the Discipline of Planning",
+        paragraphs: [
+          "At PCRDSP, I learned to integrate socioeconomic data, community narratives, inter-agency coordination, program design discipline, and outcome-centered evaluation.",
+          "This combination strengthened my skills in strategic planning. It gave me a broader understanding of how research, institutional coordination, and program implementation must work together. These skills would later become essential in the restructuring of Muslim Affairs institutions.",
+        ],
+      },
+      {
+        heading: "OCIA: Entering the Heart of Muslim Filipino Governance",
+        paragraphs: [
+          "In May 1981, I transferred to the Office of the Commissioner for Islamic Affairs (OCIA) as a Development Management Officer I. This was the moment my professional life truly aligned with my personal identity.",
+          "OCIA had a clear mission: to represent and address the concerns of Muslim Filipinos within the national government structure. But the mandate was only as strong as the institutional capacity behind it, and that capacity needed expansion, clarity, and leadership.",
+          "The early 1980s were a period of political complexity and institutional transition. OCIA was tasked with policy formulation, religious affairs, education, cultural preservation, and socioeconomic coordination for Muslim communities. The work was broad, sensitive, and often politically charged.",
+        ],
+      },
+      {
+        heading: "The Work That Defined My Early Years in OCIA",
+        paragraphs: [
+          "My responsibilities grew rapidly. I worked on policy research, project development, program coordination, socioeconomic assessments, drafting organizational frameworks, and inter-agency negotiations.",
+          "I was often the youngest in the room, but age mattered little when the work demanded competence, professionalism, and grounded understanding.",
+          "Over time, I became involved in organizational restructuring efforts, analyzing weaknesses, proposing institutional reforms, and advocating for stronger representation for Muslim Filipinos.",
+        ],
+      },
+      {
+        heading: "Institutional Transformation: OCIA to MMA",
+        paragraphs: [
+          "On May 31, 1981, OCIA was abolished and replaced by the Ministry of Muslim Affairs (MMA), which began full operations in January 1982. I was promoted to Senior Development Management Officer, a role that placed me at the core of program planning and policy coordination.",
+          "This transition was not simply a change of name. It reflected expanded mandates, broader national expectations, deeper engagement with local communities, and increased responsibility for institutional leadership.",
+          "As MMA emerged, I found myself involved in drafting structures, aligning programs with national policy directions, and ensuring that Muslim concerns were integrated into government plans.",
+        ],
+      },
+      {
+        heading: "Lessons That Shaped My Leadership Approach",
+        paragraphs: [
+          "The early 1980s were demanding but formative. I learned four important lessons.",
+          "First, institutions evolve, and leaders must evolve with them. Bureaucracies change because of politics, but professionals must uphold continuity and integrity.",
+          "Second, policy without cultural understanding fails. Serving Muslim Filipinos required a deep appreciation of identity, faith, and social dynamics.",
+          "Third, technical competence earns respect across political lines. Even in complex environments, consistent work builds trust.",
+          "Finally, you do not lead by title, but by contribution. As a young officer, my influence grew from the quality of my work.",
+        ],
+      },
+      {
+        heading:
+          "The Beginning of a Long Journey in Muslim Filipino Governance",
+        paragraphs: [
+          "My years in PCRDSP and OCIA opened the path for nearly two decades of involvement in the institutional development of Muslim Affairs in the Philippines. These experiences prepared me for the organizational transitions ahead, from MMA to OMACC, and eventually to the Office on Muslim Affairs.",
+          "The road from Ranao had now led me into the core of national policy work. What began as technical research evolved into leadership responsibilities. As institutions around me transformed, I grew into roles that demanded not only skill but integrity and courage.",
+          "The next chapter would take me deeper into the bureaucracy, into the complexities of institutional restructuring, leadership challenges, and the evolution of Muslim Filipino governance.",
+        ],
+      },
+    ],
   },
-  sections: [
-    {
-      heading: "Where Policy Meets the Realities of Rural Communities",
-      paragraphs: [
-        "Moving from SPDA into the Philippine Center for Rural Development Studies Program (PCRDSP) and later the Office of the Commissioner for Islamic Affairs (OCIA) marked a decisive turn in my career. If SPDA gave me technical grounding and PhilPA exposed me to administrative processes, PCRDSP and OCIA placed me directly where my identity and professional purpose converged: serving the needs of Muslim Filipinos at the national level.",
-        "When I joined PCRDSP, I began seeing policy work not just as research outputs but as a bridge between planning tables and the daily struggles of communities. The focus on rural development widened my understanding of why certain regions lagged behind, how political decisions shaped local outcomes, why development required patience and consistent follow-through, and how communities responded differently depending on their culture and identity.",
-        "PCRDSP taught me that policy must be both technically sound and socially grounded. A beautifully written program is meaningless if it does not touch the lived realities of the people it intends to serve."
-      ]
-    },
-    {
-      heading: "PCRDSP: Strengthening the Discipline of Planning",
-      paragraphs: [
-        "At PCRDSP, I learned to integrate socioeconomic data, community narratives, inter-agency coordination, program design discipline, and outcome-centered evaluation.",
-        "This combination strengthened my skills in strategic planning. It gave me a broader understanding of how research, institutional coordination, and program implementation must work together. These skills would later become essential in the restructuring of Muslim Affairs institutions."
-      ]
-    },
-    {
-      heading: "OCIA: Entering the Heart of Muslim Filipino Governance",
-      paragraphs: [
-        "In May 1981, I transferred to the Office of the Commissioner for Islamic Affairs (OCIA) as a Development Management Officer I. This was the moment my professional life truly aligned with my personal identity.",
-        "OCIA had a clear mission: to represent and address the concerns of Muslim Filipinos within the national government structure. But the mandate was only as strong as the institutional capacity behind it, and that capacity needed expansion, clarity, and leadership.",
-        "The early 1980s were a period of political complexity and institutional transition. OCIA was tasked with policy formulation, religious affairs, education, cultural preservation, and socioeconomic coordination for Muslim communities. The work was broad, sensitive, and often politically charged."
-      ]
-    },
-    {
-      heading: "The Work That Defined My Early Years in OCIA",
-      paragraphs: [
-        "My responsibilities grew rapidly. I worked on policy research, project development, program coordination, socioeconomic assessments, drafting organizational frameworks, and inter-agency negotiations.",
-        "I was often the youngest in the room, but age mattered little when the work demanded competence, professionalism, and grounded understanding.",
-        "Over time, I became involved in organizational restructuring efforts, analyzing weaknesses, proposing institutional reforms, and advocating for stronger representation for Muslim Filipinos."
-      ]
-    },
-    {
-      heading: "Institutional Transformation: OCIA to MMA",
-      paragraphs: [
-        "On May 31, 1981, OCIA was abolished and replaced by the Ministry of Muslim Affairs (MMA), which began full operations in January 1982. I was promoted to Senior Development Management Officer, a role that placed me at the core of program planning and policy coordination.",
-        "This transition was not simply a change of name. It reflected expanded mandates, broader national expectations, deeper engagement with local communities, and increased responsibility for institutional leadership.",
-        "As MMA emerged, I found myself involved in drafting structures, aligning programs with national policy directions, and ensuring that Muslim concerns were integrated into government plans."
-      ]
-    },
-    {
-      heading: "Lessons That Shaped My Leadership Approach",
-      paragraphs: [
-        "The early 1980s were demanding but formative. I learned four important lessons.",
-        "First, institutions evolve, and leaders must evolve with them. Bureaucracies change because of politics, but professionals must uphold continuity and integrity.",
-        "Second, policy without cultural understanding fails. Serving Muslim Filipinos required a deep appreciation of identity, faith, and social dynamics.",
-        "Third, technical competence earns respect across political lines. Even in complex environments, consistent work builds trust.",
-        "Finally, you do not lead by title, but by contribution. As a young officer, my influence grew from the quality of my work."
-      ]
-    },
-    {
-      heading: "The Beginning of a Long Journey in Muslim Filipino Governance",
-      paragraphs: [
-        "My years in PCRDSP and OCIA opened the path for nearly two decades of involvement in the institutional development of Muslim Affairs in the Philippines. These experiences prepared me for the organizational transitions ahead, from MMA to OMACC, and eventually to the Office on Muslim Affairs.",
-        "The road from Ranao had now led me into the core of national policy work. What began as technical research evolved into leadership responsibilities. As institutions around me transformed, I grew into roles that demanded not only skill but integrity and courage.",
-        "The next chapter would take me deeper into the bureaucracy, into the complexities of institutional restructuring, leadership challenges, and the evolution of Muslim Filipino governance."
-      ]
-    }
-  ]
-},
 
-{
-  url: "/biography/jeddah-years",
-  title: "The Jeddah Years",
-  heading: "The Jeddah Years: Reinvention and Faith",
-  description:
-    "A sixteen-year journey of professional reinvention, technical growth, service, and spiritual renewal in Saudi Arabia.",
-  chapterNavigation: {
-    previousUrl: "/biography/policy-and-governance/",
-    previousTitle: "Previous Chapter: Leadership in Public Service",
-    nextUrl: "/biography/ehajj/",
-    nextTitle: "Next Chapter: Returning Home and eHajj",
+  {
+    url: "/biography/building-muslim-institutions",
+    title: "Building Muslim Institutions",
+    heading: "Building Muslim Institutions: MMA, OMACC, OMA",
+    description:
+      "A first-person account of nearly two decades of institution-building in Muslim Filipino governance, from MMA to OMACC and OMA.",
+    chapterNavigation: {
+      previousUrl: "/biography/policy-and-governance/",
+      previousTitle: "Chapter 5: Policy and Governance",
+      nextUrl: "/biography/leadership-in-the-bureaucracy/",
+      nextTitle: "Chapter 7: Leadership in the Bureaucracy",
+    },
+    sections: [
+      {
+        heading: "Where Identity, Faith, and Governance Were Tested in Silence",
+        paragraphs: [
+          "When the Ministry of Muslim Affairs (MMA) began full operations in January 1982, I found myself standing at the heart of a fragile yet historic experiment, a new government body formed to give formal recognition, structure, and dignity to Muslim Filipinos within the national bureaucracy.",
+          "It was more than an administrative reorganization. It was a declaration that a long-marginalized community had a rightful place in the nation's consciousness.",
+          "As a Senior Development Management Officer, my work placed me at the precise point where policy met reality, where ideals had to withstand budgets, politics, and competing interests. Expectations were rising, resources were limited, and the task before us required more than technical skill. It required cultural understanding and moral clarity.",
+          "I was no longer simply doing a job. I was helping shape an institution that carried the hopes of a people.",
+        ],
+      },
+      {
+        heading: "MMA: A Ministry Built on Aspirations and Urgencies",
+        paragraphs: [
+          "The Ministry carried broad and sensitive mandates:",
+          "Cultural preservation; religious affairs; community development; socio-economic programs; coordination with national line agencies; and development support in conflict-affected areas.",
+          "Each mandate was heavy with history. Each program was tied to communities that had waited generations for recognition.",
+          "Inside MMA, I spent long days and quiet nights drafting institutional frameworks, designing program structures, coordinating with regional and provincial offices, preparing budget justifications, attending inter-agency conferences, and translating community needs into government language.",
+          "It was a time of urgency and idealism. There was not enough manpower. There were not enough systems. But there was enough faith.",
+        ],
+      },
+      {
+        heading: "Building What We Could Not Yet Call a Mosque",
+        paragraphs: [
+          "One of my most delicate yet meaningful assignments involved overseeing the development of Muslim cultural centers and madaris throughout the country.",
+          "Because of the constitutional provision on the separation of church and state, we were not allowed to use the term mosque in government funding documents. And so, we carefully and respectfully used the term “Muslim Cultural Centers.”",
+          "Behind that neutral term were real places of worship, learning, and gathering.",
+          "I was directly involved in site identification, program planning, budget preparation, coordination with local government units, and monitoring implementation in the field.",
+          "These projects extended up until the time of my departure for Jeddah in 2000.",
+          "Years later, after I had already left government, I was informed that the Grants-in-Aid program supporting these centers was terminated, not because it lacked value, but because my successor failed to sustain the complex budgeting and coordination processes involved.",
+          "This news pained me deeply.",
+          "It was a reminder that institutions do not collapse from external pressure alone. They also fade when commitment and continuity are lost.",
+        ],
+      },
+      {
+        heading: "1983: Abolition and the Birth of OMACC",
+        paragraphs: [
+          "In 1983, MMA was abolished and replaced by the Office on Muslim Affairs and Cultural Communities (OMACC).",
+          "To outsiders, it appeared as a simple structural change. To us inside, it meant confusion, reorganization, uncertainty, and vulnerability.",
+          "OMACC now united Muslim Filipinos, Indigenous Peoples, and other cultural communities.",
+          "The rationale was integration. The reality was complexity.",
+          "As mandates expanded, focus weakened. Different histories, struggles, and identities were being asked to share the same limited institutional attention.",
+          "My work shifted from implementation to advocacy and protection, ensuring that Muslim Filipino programs did not fade into the margins of diversity.",
+          "It required defending budgets, preserving program continuity, advocating for institutional clarity, bridging gaps between central and regional voices, and balancing inclusivity with cultural specificity.",
+          "OMACC taught me that identity cannot be dissolved in the name of unity. True inclusion must honor difference.",
+        ],
+      },
+      {
+        heading: "1986: A Year That Changed My Soul and Mind",
+        paragraphs: [
+          "The year 1986 marked two life-defining milestones.",
+          "First, I was given the opportunity to perform Hajj.",
+          "At that time, Masjid al-Haram and its surroundings were not yet the vast developments we see today. The city was humbler, more intimate, more raw. The air of devotion was almost tangible.",
+          "When I stood before the Ka'bah for the first time, no title, no rank, no responsibility mattered.",
+          "I was only a servant. A Maranao. A Muslim. A soul before Allah.",
+          "That pilgrimage reset something in me. It purified intentions that I did not even realize had been clouded by ambition, frustration, or politics.",
+          "Secondly, in that same year, I was invited by the United States Embassy in Manila to join the International Visitors Program (IVP) of the U.S. Information Agency.",
+          "For 30 days, I travelled through Washington, D.C.; New York City; Baltimore, Maryland; Pennsylvania; Huntsville, Alabama; Seattle, Washington; San Francisco; Los Angeles; and Honolulu, Hawaii.",
+          "The program focused on the role of minority groups in American political, economic, educational, and socio-cultural life. At the East-West Center in Hawaii, I participated in deep discussions on the situation of Muslim communities in the Philippines.",
+          "It was eye-opening.",
+          "I saw how minorities survived, thrived, struggled, and organized. I learned how identity could be both a strength and a political burden. And I returned home knowing:",
+          "My work in OMA was not small. It was part of a global struggle for dignity and representation.",
+        ],
+      },
+      {
+        heading: "1987: The Birth of OMA",
+        paragraphs: [
+          "In 1987, OMACC was abolished and the Office on Muslim Affairs (OMA) was created.",
+          "This time, the mandate was clear, the focus was restored, and the institutional identity was re-centered on Muslim Filipinos.",
+          "By this time, I had already become part of the institution's living memory.",
+          "I was appointed Supervising Development Management Officer V, Chief of the Planning and Evaluation Division, and in 1995, I became Planning Director, overseeing the technical backbone of OMA.",
+          "My responsibilities now included national development planning for Muslim communities, program monitoring and evaluation systems, inter-agency coordination, regional development strategy, and long-range institutional visioning.",
+          "Few people saw the planning room. But inside that room, decisions were made that shaped regions, provinces, and generations.",
+          "I learned that technical leadership is moral leadership. Numbers were never just numbers. They were destinies in decimal form.",
+        ],
+      },
+      {
+        heading: "1998: The Vision of a Digital Future",
+        paragraphs: [
+          "In 1998, I developed the Five-Year Information Systems Strategic Plan of OMA.",
+          "This plan outlined a full digital transformation of the institution: databases, systems, connectivity, security, and workflow integration.",
+          "It was forwarded to the National Computer Center (now DICT) and was officially approved and endorsed to the Department of Budget and Management (DBM).",
+          "OMA was set to become one of the first fully-computerized government agencies in the country had the plan been implemented to the letter.",
+          "In 1999, the first tranche of funding was released.",
+          "But history, again, chose a different path. My impending departure the following year would change everything.",
+        ],
+      },
+      {
+        heading: "The Rise to CESO, and the Quiet Moral Battle",
+        paragraphs: [
+          "In 1998, I took the Management Aptitude Test Battery (MATB) administered by the Career Executive Service Board.",
+          "I passed the written examination and the three-tier process and was granted the rank of CESO IV in 1999.",
+          "For many, it was the end goal. For me, it was a confirmation, not of ambition, but of discipline.",
+          "I had become a Maranao who had risen, honestly and steadily, through one of the most difficult bureaucratic ladders in government.",
+          "Yet with higher rank came louder temptation: political pressure, silent expectations, opportunistic alliances, and moral compromises disguised as “practical decisions.”",
+          "And I saw what corruption does to institutions. And I saw what power does to weak men.",
+          "That realization did not make me proud. It made me uneasy.",
+        ],
+      },
+      {
+        heading: "Institution-Building and Its Hidden Cost",
+        paragraphs: [
+          "Across MMA, OMACC, and OMA, I gave nearly two decades of my life.",
+          "I invested time, energy, youth, vision, nights without sleep, and weekends without rest.",
+          "I built systems that others would inherit. I defended programs that others would later neglect. I remained when others passed through.",
+          "And in those years, I learned:",
+          "Restructuring tests a person's integrity more than routine work. Real progress is slow, invisible, and layered. Technical people preserve institutional memory. Cultural understanding is policy power. Silent work carries the heaviest weight.",
+          "Yet institutions are only as strong as the people who remain inside them.",
+          "By the late 1990s, I realized something painful: the system I helped build was beginning to ask me to betray the values that formed it.",
+          "That realization would soon bring me to the most difficult decision of my life.",
+          "The next chapter would not be about advancement, but about departure.",
+          "And sometimes, leaving with integrity is the highest form of leadership.",
+        ],
+      },
+    ],
   },
-  sections: [
-    {
-      heading: "Where Skill Became Worship and Work Became Service",
-      paragraphs: [
-        "When I left the Office on Muslim Affairs in 2000, I walked away from power, rank, and position. But I was also moving toward something my heart had long desired: renewal.",
-        "My departure was not an escape. It was a return to myself, a decision to pursue a life more closely aligned with conscience and faith. I was leaving behind a respected government career for a foreign land, a different industry, and an uncertain future. Yet beneath that uncertainty was a quiet conviction: Allah guides those who move toward Him.",
-        "Jeddah became the beginning of that new chapter.",
-        "Saudi Arabia offered more than employment. It brought me closer to Makkah and Madinah, gave me an opportunity to rebuild my professional life, and allowed me to rediscover a sense of peace that had become increasingly important to me."
-      ]
+
+  {
+    url: "/biography/leadership-in-the-bureaucracy",
+    title: "Leadership in the Bureaucracy",
+    heading: "Leadership in the Bureaucracy: Director and CESO IV",
+    description:
+      "The responsibilities, challenges, and moral tests of serving as Planning Director of the Office on Muslim Affairs and earning the rank of CESO IV.",
+    chapterNavigation: {
+      previousUrl: "/biography/building-muslim-institutions/",
+      previousTitle: "Chapter 6: Building Muslim Institutions",
     },
-    {
-      heading: "Entering Jeddah: A New Life Begins",
-      paragraphs: [
-        "When I first arrived in Jeddah, I expected hardship, and I experienced it. I expected culture shock, and I lived through it. What I did not anticipate was the profound calm that came from being closer to the two holy cities and experiencing a different rhythm of life.",
-        "Jeddah was a mosaic of the Ummah. South Asians, Africans, Middle Easterners, and Filipinos lived and worked alongside one another, each carrying personal histories, sacrifices, and quiet struggles.",
-        "In that vast community of migrant workers, I was simply one OFW among thousands. No one knew that I had once been a Planning Director. No one knew that I had held the rank of CESO.",
-        "That anonymity became a gift.",
-        "For many years, I had been addressed as Director, Sir, or a government official. In Jeddah, those titles no longer defined me. I was simply Ashary, a believer, a worker, and a servant of Allah.",
-        "And that was enough."
-      ]
+    sections: [
+      {
+        heading: "The Responsibilities of Senior Leadership",
+        paragraphs: [
+          "By the mid-1990s, I had reached a position in government service that many worked entire careers to attain. As Planning Director of the Office on Muslim Affairs (OMA) and eventually a Career Executive Service Officer (CESO IV), I stood at the upper tier of the bureaucracy, trusted to lead, expected to perform, and uniquely positioned to influence programs that affected Muslim Filipinos nationwide.",
+          "These were the years when responsibility carried real weight. Every document I signed, every policy I shaped, and every recommendation I made had consequences far beyond the walls of the office. Leadership was no longer theoretical; it was daily practice.",
+        ],
+      },
+      {
+        heading: "The Role of a Planning Director",
+        paragraphs: [
+          "As Planning Director, I was entrusted with the nerve center of the organization. Planning and evaluation guided everything OMA did, from program design and budget proposals to monitoring mechanisms and the long-term direction of the institution.",
+          "My duties included overseeing agency-wide planning, crafting institutional development frameworks, supervising monitoring and evaluation systems, preparing annual and multi-year plans, coordinating with NEDA, DBM, OPAPP, and other agencies, ensuring alignment between national priorities and community needs, and leading inter-agency committees and technical working groups.",
+          "In an institution that frequently shifted between political currents and cultural sensitivities, the Planning Division was the stabilizing force, the place where continuity lived.",
+        ],
+      },
+      {
+        heading: "Leadership Without Spectacle",
+        paragraphs: [
+          "My leadership style was shaped by two forces: my Maranao upbringing and my grounding in technical work.",
+          "I believed leadership did not require noise. It demanded steadiness, integrity, and the ability to anchor an organization through transitions.",
+          "I was not the loudest in meetings. I did not seek the spotlight. But I earned respect through consistent delivery, analytical clarity, calm under pressure, adherence to processes, and respect for colleagues regardless of rank.",
+          "Many colleagues came to rely on my sense of fairness. Young staff sought guidance. Senior officials trusted me with sensitive assignments. It was a quiet kind of leadership, but it influenced the institution in meaningful ways.",
+        ],
+      },
+      {
+        heading: "Earning the CESO Rank: Recognition and Responsibility",
+        paragraphs: [
+          "In 1998, after passing the rigorous Management Aptitude Test Battery (MATB), the Assessment Center, and panel interviews, I completed the formal requirements of the Career Executive Service (CES).",
+          "In 1999, I received the rank of CESO IV, one of the highest honors for career bureaucrats in the Philippines.",
+          "To others, this was a moment of triumph. Many congratulated me. Some envied me. A few saw it as the culmination of my rise from a young researcher to a senior official in just two decades.",
+          "But for me, it represented something deeper: confirmation that principled, disciplined, and honest work still had a place in a system that often rewarded otherwise.",
+          "The rank was not a title I chased. It came as a result of the work itself.",
+        ],
+      },
+      {
+        heading: "The Unseen Realities of Bureaucratic Leadership",
+        paragraphs: [
+          "Yet prestige carried its own burdens.",
+          "By the late 1990s, I began seeing the contradictions within the bureaucracy more clearly: competence was frequently overshadowed by connections; budgets were vulnerable to misuse; political interests often trumped technical soundness; reforms could be undone with a single signature; and systemic weaknesses rewarded mediocrity, not integrity.",
+          "The higher my position, the clearer these contradictions became.",
+          "Leadership in the bureaucracy meant facing realities that were not always easy to accept: people who entered service for power, not purpose; projects proposed for political gain, not community benefit; pressures to make decisions that compromised standards; subtle invitations to graft; and normalized shortcuts that eroded institutional credibility.",
+          "As Planning Director and CESO IV, I often found myself at the crossroads between what was easy and what was right.",
+        ],
+      },
+      {
+        heading: "Standing on Principles Amid Pressure",
+        paragraphs: [
+          "There were moments when decisions required moral courage. Situations arose where technical guidelines were challenged by political demands. Opportunities appeared, quiet, tempting, seemingly harmless, that could have enriched me personally but would have compromised my values.",
+          "I chose integrity every time.",
+          "Colleagues sometimes asked why I refused certain offers. A few even expressed disbelief that I walked away from “benefits” that others considered normal. But I knew the cost. Compromise begins small; once it starts, it becomes difficult to stop.",
+          "My background, my faith, and my upbringing in Lanao anchored me.",
+          "I remembered the lessons of my parents: dignity cannot be bought; honor must be protected; integrity, once broken, cannot be restored.",
+          "These principles carried me through moments when saying “no” meant standing alone.",
+        ],
+      },
+      {
+        heading: "The Paradox of Success",
+        paragraphs: [
+          "On paper, I was at the peak of my career: Planning Director, CESO IV, two decades of institutional memory, respected by colleagues, and trusted by leadership.",
+          "But beneath the achievements was a growing restlessness.",
+          "Success in the bureaucracy came with shadows: the daily proximity to corruption, the slow erosion of idealism, the exhaustion of navigating politics, the moral fatigue of resisting pressures, and the realization that integrity could isolate you.",
+          "I reached a difficult but honest conclusion: remaining in the system could eventually force me into compromises I did not want to make.",
+        ],
+      },
+      {
+        heading: "The Quiet Reflection Before the Crossroads",
+        paragraphs: [
+          "There were nights when I left the office long after sunset, walked to the jeepney stop, and asked myself:",
+          "“How long can I operate in this environment without losing the principles I fought to uphold?”",
+          "The question haunted me more as the years passed.",
+          "By 1999, I was a CESO IV, admired, stable, successful, but internally, I felt the weight of a moral decision approaching. And it would come sooner than I expected.",
+          "Leadership had brought me to the top of the institution. But integrity would soon lead me somewhere entirely different.",
+          "The next chapter is about that moment of truth, about choosing faith and principle over rank and career.",
+        ],
+      },
+    ],
+  },
+
+  {
+    url: "/biography/jeddah-years",
+    title: "The Jeddah Years",
+    heading: "The Jeddah Years: Reinvention and Faith",
+    description:
+      "A sixteen-year journey of professional reinvention, technical growth, service, and spiritual renewal in Saudi Arabia.",
+    chapterNavigation: {
+      previousUrl: "/biography/policy-and-governance/",
+      previousTitle: "Previous Chapter: Leadership in Public Service",
+      nextUrl: "/biography/ehajj/",
+      nextTitle: "Next Chapter: Returning Home and eHajj",
     },
-    {
-      heading: "CAPSA: My First Job in Saudi Arabia",
-      paragraphs: [
-        "My first employment in Saudi Arabia was as an eCommerce Manager at Computer Analysts and Programmers Saudi Arabia (CAPSA).",
-        "At first glance, the transition from development planning in government to technology management in the private sector might appear drastic. But my years in government had already trained me to think in systems, organize complex processes, analyze problems, and plan with a long-term perspective.",
-        "Those abilities proved useful in my new environment.",
-        "At CAPSA, I was introduced to early online retail systems, digital logistics, IT workflows, database-driven operations, multinational team coordination, and a fast-paced culture where results mattered immediately.",
-        "Unlike the bureaucratic environment I had left behind, problems in this setting could affect actual business operations in real time. Systems had to work. Processes had to be reliable. Decisions had practical consequences.",
-        "The experience sharpened my discipline and awakened something I had always enjoyed: the logic, structure, and architecture behind information systems.",
-        "My government experience had not been wasted. It had prepared me for a different field of work.",
-        "But the greater transformation in my professional life was still ahead."
-      ]
-    },
-    {
-      heading: "Fikra Group: Where I Truly Became an I.T. Specialist",
-      paragraphs: [
-        "A few months later, I transferred to the Fikra Group of Companies, where I was appointed Information Technology Specialist.",
-        "The responsibilities extended far beyond a single job title. I became deeply involved in the company's digital infrastructure and handled a broad range of technical functions, including network administration covering LAN and WAN environments, remote server administration, website design and development, information systems auditing, database management, system security and integrity, multimedia and visual design, corporate IT support, and system troubleshooting and disaster recovery.",
-        "The corporate environment demanded speed, precision, and reliability. There were no special privileges or political considerations to depend on. Performance and the quality of one's work mattered.",
-        "It was in this environment that I rediscovered the satisfaction of pure, honest work.",
-        "I also pursued international professional certifications to strengthen my technical credentials and discipline:",
-        "2001: Microsoft Certified System Administrator (MCSA).",
-        "2002: Microsoft Certified Professional (MCP).",
-        "2004: Certified Information Systems Auditor (CISA).",
-        "These certifications were not simply credentials to add to my résumé. They represented commitments to professional competence and continuous learning. They affirmed that I had chosen a path where I could continue to grow and contribute."
-      ]
-    },
-    {
-      heading: "Thirty-Five Websites, and the Many Built for Free",
-      paragraphs: [
-        "Between 2000 and 2016, I personally designed and developed thirty-five multilingual websites for companies and institutions based in Saudi Arabia.",
-        "These were professional projects that required more than the ability to write code or arrange pages. They involved design architecture, multilingual integration, secure hosting, content structuring, and usability across different cultures.",
-        "But I never wanted my technical knowledge to serve only commercial purposes.",
-        "Through the reseller hosting account of Fikra Group, which I managed, I also created websites without charge for Philippine-based organizations and causes close to my heart. These included Alpha Phi Omega chapters, APO Alumni Associations, APO–Center for Environmental Advocacy (APO-CEA), The Ranao Friday Club, and other community and advocacy groups.",
-        "I gave not only my time and technical skills. I also personally shouldered the costs of domain names and web hosting.",
-        "No one asked me to do it. No one paid me for it. And no one necessarily knew the full extent of what it cost.",
-        "I did it because I believed that knowledge should be shared. Skills become more meaningful when they are used to help others.",
-        "For me, service did not always require a formal position, recognition, or compensation. Sometimes, the most meaningful contribution was the work done quietly, without expecting anything in return.",
-        "I regarded such service as a form of sadaqah, an offering made sincerely for the sake of Allah."
-      ]
-    },
-    {
-      heading: "Life as an OFW: Hardship and Brotherhood",
-      paragraphs: [
-        "Life in Jeddah was not without its difficulties.",
-        "There were long working hours, separation from loved ones, cultural loneliness, financial obligations, and memories that returned during quiet moments at night.",
-        "Living abroad meant learning to carry responsibilities while being physically distant from family and the familiar surroundings of home.",
-        "Yet the experience also brought unexpected friendships and brotherhood.",
-        "We celebrated Eid together. We supported one another through personal difficulties. We shared meals, coffee, prayers, laughter, and frustrations.",
-        "Among fellow migrants, I found a sense of unity that crossed nationalities and backgrounds. We were all working toward a better life, but many of us were also searching for meaning, companionship, and a sense of belonging.",
-        "Those relationships helped make the difficult years more bearable. They reminded me that even far from home, people could build a community through mutual understanding and support."
-      ]
-    },
-    {
-      heading: "The Spiritual Center of My Life",
-      paragraphs: [
-        "More than professional advancement, financial security, or technical achievement, Jeddah gave me opportunities to return to Allah again and again.",
-        "I performed Hajj almost every year and undertook Umrah frequently, sometimes with friends and sometimes alone.",
-        "Standing before the Ka'bah, I often found myself weeping quietly. It was not sadness. It was a feeling of release, a moment when the burdens carried through years of public service and personal struggle seemed to fall away.",
-        "It was there that I began to understand my departure from government service in a different light.",
-        "Leaving power was not necessarily a loss. It could also be a divine exchange.",
-        "The years in Jeddah gave me humility, clarity, knowledge, discipline, and a different understanding of leadership.",
-        "I had once occupied positions recognized by government. Now I was learning to value a form of service that required no title and sought no public recognition.",
-        "My spiritual life became the center around which the other parts of my life found their proper place."
-      ]
-    },
-    {
-      heading: "Sixteen Years of Quiet Reconstruction",
-      paragraphs: [
-        "From 2000 to 2016, Jeddah became my school.",
-        "I became more technically seasoned. I lived away from the political environment I had left behind. I deepened my faith, learned resilience from fellow migrants, practiced service without recognition, and rediscovered gratitude.",
-        "At the time, I did not fully realize what those years were preparing me for.",
-        "The work I was doing in servers, networks, websites, databases, and information systems was shaping the technical foundation for what would come later. The personal discipline I developed, together with the spiritual lessons of those years, was also preparing me for another chapter of service.",
-        "Eventually, the knowledge and experience I gained in Saudi Arabia would become important in the development of the eHajj System and, much later, the Maranao Digital Ecosystem.",
-        "Looking back, I no longer regard those sixteen years as an interruption in my public-service journey.",
-        "Jeddah was not exile.",
-        "It was preparation.",
-        "I had left government as a Planning Director and CESO, but I was being prepared to return home with a different set of skills, a renewed sense of purpose, and a deeper understanding of service.",
-        "The next chapter would bring me back to the Philippines, not as a politician or government director, but as a builder, a planner, a servant of pilgrims, and a bridge between tradition and technology."
-      ]
-    }
-  ],
-},
+    sections: [
+      {
+        heading: "Where Skill Became Worship and Work Became Service",
+        paragraphs: [
+          "When I left the Office on Muslim Affairs in 2000, I walked away from power, rank, and position. But I was also moving toward something my heart had long desired: renewal.",
+          "My departure was not an escape. It was a return to myself, a decision to pursue a life more closely aligned with conscience and faith. I was leaving behind a respected government career for a foreign land, a different industry, and an uncertain future. Yet beneath that uncertainty was a quiet conviction: Allah guides those who move toward Him.",
+          "Jeddah became the beginning of that new chapter.",
+          "Saudi Arabia offered more than employment. It brought me closer to Makkah and Madinah, gave me an opportunity to rebuild my professional life, and allowed me to rediscover a sense of peace that had become increasingly important to me.",
+        ],
+      },
+      {
+        heading: "Entering Jeddah: A New Life Begins",
+        paragraphs: [
+          "When I first arrived in Jeddah, I expected hardship, and I experienced it. I expected culture shock, and I lived through it. What I did not anticipate was the profound calm that came from being closer to the two holy cities and experiencing a different rhythm of life.",
+          "Jeddah was a mosaic of the Ummah. South Asians, Africans, Middle Easterners, and Filipinos lived and worked alongside one another, each carrying personal histories, sacrifices, and quiet struggles.",
+          "In that vast community of migrant workers, I was simply one OFW among thousands. No one knew that I had once been a Planning Director. No one knew that I had held the rank of CESO.",
+          "That anonymity became a gift.",
+          "For many years, I had been addressed as Director, Sir, or a government official. In Jeddah, those titles no longer defined me. I was simply Ashary, a believer, a worker, and a servant of Allah.",
+          "And that was enough.",
+        ],
+      },
+      {
+        heading: "CAPSA: My First Job in Saudi Arabia",
+        paragraphs: [
+          "My first employment in Saudi Arabia was as an eCommerce Manager at Computer Analysts and Programmers Saudi Arabia (CAPSA).",
+          "At first glance, the transition from development planning in government to technology management in the private sector might appear drastic. But my years in government had already trained me to think in systems, organize complex processes, analyze problems, and plan with a long-term perspective.",
+          "Those abilities proved useful in my new environment.",
+          "At CAPSA, I was introduced to early online retail systems, digital logistics, IT workflows, database-driven operations, multinational team coordination, and a fast-paced culture where results mattered immediately.",
+          "Unlike the bureaucratic environment I had left behind, problems in this setting could affect actual business operations in real time. Systems had to work. Processes had to be reliable. Decisions had practical consequences.",
+          "The experience sharpened my discipline and awakened something I had always enjoyed: the logic, structure, and architecture behind information systems.",
+          "My government experience had not been wasted. It had prepared me for a different field of work.",
+          "But the greater transformation in my professional life was still ahead.",
+        ],
+      },
+      {
+        heading: "Fikra Group: Where I Truly Became an I.T. Specialist",
+        paragraphs: [
+          "A few months later, I transferred to the Fikra Group of Companies, where I was appointed Information Technology Specialist.",
+          "The responsibilities extended far beyond a single job title. I became deeply involved in the company's digital infrastructure and handled a broad range of technical functions, including network administration covering LAN and WAN environments, remote server administration, website design and development, information systems auditing, database management, system security and integrity, multimedia and visual design, corporate IT support, and system troubleshooting and disaster recovery.",
+          "The corporate environment demanded speed, precision, and reliability. There were no special privileges or political considerations to depend on. Performance and the quality of one's work mattered.",
+          "It was in this environment that I rediscovered the satisfaction of pure, honest work.",
+          "I also pursued international professional certifications to strengthen my technical credentials and discipline:",
+          "2001: Microsoft Certified System Administrator (MCSA).",
+          "2002: Microsoft Certified Professional (MCP).",
+          "2004: Certified Information Systems Auditor (CISA).",
+          "These certifications were not simply credentials to add to my résumé. They represented commitments to professional competence and continuous learning. They affirmed that I had chosen a path where I could continue to grow and contribute.",
+        ],
+      },
+      {
+        heading: "Thirty-Five Websites, and the Many Built for Free",
+        paragraphs: [
+          "Between 2000 and 2016, I personally designed and developed thirty-five multilingual websites for companies and institutions based in Saudi Arabia.",
+          "These were professional projects that required more than the ability to write code or arrange pages. They involved design architecture, multilingual integration, secure hosting, content structuring, and usability across different cultures.",
+          "But I never wanted my technical knowledge to serve only commercial purposes.",
+          "Through the reseller hosting account of Fikra Group, which I managed, I also created websites without charge for Philippine-based organizations and causes close to my heart. These included Alpha Phi Omega chapters, APO Alumni Associations, APO–Center for Environmental Advocacy (APO-CEA), The Ranao Friday Club, and other community and advocacy groups.",
+          "I gave not only my time and technical skills. I also personally shouldered the costs of domain names and web hosting.",
+          "No one asked me to do it. No one paid me for it. And no one necessarily knew the full extent of what it cost.",
+          "I did it because I believed that knowledge should be shared. Skills become more meaningful when they are used to help others.",
+          "For me, service did not always require a formal position, recognition, or compensation. Sometimes, the most meaningful contribution was the work done quietly, without expecting anything in return.",
+          "I regarded such service as a form of sadaqah, an offering made sincerely for the sake of Allah.",
+        ],
+      },
+      {
+        heading: "Life as an OFW: Hardship and Brotherhood",
+        paragraphs: [
+          "Life in Jeddah was not without its difficulties.",
+          "There were long working hours, separation from loved ones, cultural loneliness, financial obligations, and memories that returned during quiet moments at night.",
+          "Living abroad meant learning to carry responsibilities while being physically distant from family and the familiar surroundings of home.",
+          "Yet the experience also brought unexpected friendships and brotherhood.",
+          "We celebrated Eid together. We supported one another through personal difficulties. We shared meals, coffee, prayers, laughter, and frustrations.",
+          "Among fellow migrants, I found a sense of unity that crossed nationalities and backgrounds. We were all working toward a better life, but many of us were also searching for meaning, companionship, and a sense of belonging.",
+          "Those relationships helped make the difficult years more bearable. They reminded me that even far from home, people could build a community through mutual understanding and support.",
+        ],
+      },
+      {
+        heading: "The Spiritual Center of My Life",
+        paragraphs: [
+          "More than professional advancement, financial security, or technical achievement, Jeddah gave me opportunities to return to Allah again and again.",
+          "I performed Hajj almost every year and undertook Umrah frequently, sometimes with friends and sometimes alone.",
+          "Standing before the Ka'bah, I often found myself weeping quietly. It was not sadness. It was a feeling of release, a moment when the burdens carried through years of public service and personal struggle seemed to fall away.",
+          "It was there that I began to understand my departure from government service in a different light.",
+          "Leaving power was not necessarily a loss. It could also be a divine exchange.",
+          "The years in Jeddah gave me humility, clarity, knowledge, discipline, and a different understanding of leadership.",
+          "I had once occupied positions recognized by government. Now I was learning to value a form of service that required no title and sought no public recognition.",
+          "My spiritual life became the center around which the other parts of my life found their proper place.",
+        ],
+      },
+      {
+        heading: "Sixteen Years of Quiet Reconstruction",
+        paragraphs: [
+          "From 2000 to 2016, Jeddah became my school.",
+          "I became more technically seasoned. I lived away from the political environment I had left behind. I deepened my faith, learned resilience from fellow migrants, practiced service without recognition, and rediscovered gratitude.",
+          "At the time, I did not fully realize what those years were preparing me for.",
+          "The work I was doing in servers, networks, websites, databases, and information systems was shaping the technical foundation for what would come later. The personal discipline I developed, together with the spiritual lessons of those years, was also preparing me for another chapter of service.",
+          "Eventually, the knowledge and experience I gained in Saudi Arabia would become important in the development of the eHajj System and, much later, the Maranao Digital Ecosystem.",
+          "Looking back, I no longer regard those sixteen years as an interruption in my public-service journey.",
+          "Jeddah was not exile.",
+          "It was preparation.",
+          "I had left government as a Planning Director and CESO, but I was being prepared to return home with a different set of skills, a renewed sense of purpose, and a deeper understanding of service.",
+          "The next chapter would bring me back to the Philippines, not as a politician or government director, but as a builder, a planner, a servant of pilgrims, and a bridge between tradition and technology.",
+        ],
+      },
+    ],
+  },
   {
     url: "/biography/ehajj",
     title: "Returning Home and eHajj",
