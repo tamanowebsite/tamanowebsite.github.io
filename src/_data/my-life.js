@@ -5,7 +5,7 @@
 const myLifePages = [
   // SECTION 00: MY LIFE OVERVIEW
   {
-    "url": "/biography/00-my-life-overview",
+    "url": "/biography",
     "title": "My Life Overview",
     "heading": "The Road from Ranao",
     "description": "A life shaped by Ranao, faith, family, public service, and digital nation-building.",
