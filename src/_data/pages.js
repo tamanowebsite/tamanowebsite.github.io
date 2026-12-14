@@ -365,15 +365,123 @@ const pages = [
     content:
       "This chapter will trace the next phase of my public service, including policy development, institutional responsibilities, and the work of shaping Muslim Filipino governance.",
   },
-  {
-    url: "/biography/jeddah-years",
-    title: "The Jeddah Years",
-    heading: "The Jeddah Years: Reinvention and Faith",
-    description:
-      "Professional life in Saudi Arabia, information technology, expatriate experience, and spiritual renewal.",
-    content:
-      "In Jeddah, Ashary entered a new professional chapter, first with CAPSA and later with Fikra Group. Work in e-commerce, web design, multimedia, networking, and systems administration became part of a long period of professional reinvention and personal reflection.",
+
+{
+  url: "/biography/jeddah-years",
+  title: "The Jeddah Years",
+  heading: "The Jeddah Years: Reinvention and Faith",
+  description:
+    "A sixteen-year journey of professional reinvention, technical growth, service, and spiritual renewal in Saudi Arabia.",
+  chapterNavigation: {
+    previousUrl: "/biography/policy-and-governance/",
+    previousTitle: "Previous Chapter: Leadership in Public Service",
+    nextUrl: "/biography/ehajj/",
+    nextTitle: "Next Chapter: Returning Home and eHajj",
   },
+  sections: [
+    {
+      heading: "Where Skill Became Worship and Work Became Service",
+      paragraphs: [
+        "When I left the Office on Muslim Affairs in 2000, I walked away from power, rank, and position. But I was also moving toward something my heart had long desired: renewal.",
+        "My departure was not an escape. It was a return to myself, a decision to pursue a life more closely aligned with conscience and faith. I was leaving behind a respected government career for a foreign land, a different industry, and an uncertain future. Yet beneath that uncertainty was a quiet conviction: Allah guides those who move toward Him.",
+        "Jeddah became the beginning of that new chapter.",
+        "Saudi Arabia offered more than employment. It brought me closer to Makkah and Madinah, gave me an opportunity to rebuild my professional life, and allowed me to rediscover a sense of peace that had become increasingly important to me."
+      ]
+    },
+    {
+      heading: "Entering Jeddah: A New Life Begins",
+      paragraphs: [
+        "When I first arrived in Jeddah, I expected hardship, and I experienced it. I expected culture shock, and I lived through it. What I did not anticipate was the profound calm that came from being closer to the two holy cities and experiencing a different rhythm of life.",
+        "Jeddah was a mosaic of the Ummah. South Asians, Africans, Middle Easterners, and Filipinos lived and worked alongside one another, each carrying personal histories, sacrifices, and quiet struggles.",
+        "In that vast community of migrant workers, I was simply one OFW among thousands. No one knew that I had once been a Planning Director. No one knew that I had held the rank of CESO.",
+        "That anonymity became a gift.",
+        "For many years, I had been addressed as Director, Sir, or a government official. In Jeddah, those titles no longer defined me. I was simply Ashary, a believer, a worker, and a servant of Allah.",
+        "And that was enough."
+      ]
+    },
+    {
+      heading: "CAPSA: My First Job in Saudi Arabia",
+      paragraphs: [
+        "My first employment in Saudi Arabia was as an eCommerce Manager at Computer Analysts and Programmers Saudi Arabia (CAPSA).",
+        "At first glance, the transition from development planning in government to technology management in the private sector might appear drastic. But my years in government had already trained me to think in systems, organize complex processes, analyze problems, and plan with a long-term perspective.",
+        "Those abilities proved useful in my new environment.",
+        "At CAPSA, I was introduced to early online retail systems, digital logistics, IT workflows, database-driven operations, multinational team coordination, and a fast-paced culture where results mattered immediately.",
+        "Unlike the bureaucratic environment I had left behind, problems in this setting could affect actual business operations in real time. Systems had to work. Processes had to be reliable. Decisions had practical consequences.",
+        "The experience sharpened my discipline and awakened something I had always enjoyed: the logic, structure, and architecture behind information systems.",
+        "My government experience had not been wasted. It had prepared me for a different field of work.",
+        "But the greater transformation in my professional life was still ahead."
+      ]
+    },
+    {
+      heading: "Fikra Group: Where I Truly Became an I.T. Specialist",
+      paragraphs: [
+        "A few months later, I transferred to the Fikra Group of Companies, where I was appointed Information Technology Specialist.",
+        "The responsibilities extended far beyond a single job title. I became deeply involved in the company's digital infrastructure and handled a broad range of technical functions, including network administration covering LAN and WAN environments, remote server administration, website design and development, information systems auditing, database management, system security and integrity, multimedia and visual design, corporate IT support, and system troubleshooting and disaster recovery.",
+        "The corporate environment demanded speed, precision, and reliability. There were no special privileges or political considerations to depend on. Performance and the quality of one's work mattered.",
+        "It was in this environment that I rediscovered the satisfaction of pure, honest work.",
+        "I also pursued international professional certifications to strengthen my technical credentials and discipline:",
+        "2001: Microsoft Certified System Administrator (MCSA).",
+        "2002: Microsoft Certified Professional (MCP).",
+        "2004: Certified Information Systems Auditor (CISA).",
+        "These certifications were not simply credentials to add to my résumé. They represented commitments to professional competence and continuous learning. They affirmed that I had chosen a path where I could continue to grow and contribute."
+      ]
+    },
+    {
+      heading: "Thirty-Five Websites, and the Many Built for Free",
+      paragraphs: [
+        "Between 2000 and 2016, I personally designed and developed thirty-five multilingual websites for companies and institutions based in Saudi Arabia.",
+        "These were professional projects that required more than the ability to write code or arrange pages. They involved design architecture, multilingual integration, secure hosting, content structuring, and usability across different cultures.",
+        "But I never wanted my technical knowledge to serve only commercial purposes.",
+        "Through the reseller hosting account of Fikra Group, which I managed, I also created websites without charge for Philippine-based organizations and causes close to my heart. These included Alpha Phi Omega chapters, APO Alumni Associations, APO–Center for Environmental Advocacy (APO-CEA), The Ranao Friday Club, and other community and advocacy groups.",
+        "I gave not only my time and technical skills. I also personally shouldered the costs of domain names and web hosting.",
+        "No one asked me to do it. No one paid me for it. And no one necessarily knew the full extent of what it cost.",
+        "I did it because I believed that knowledge should be shared. Skills become more meaningful when they are used to help others.",
+        "For me, service did not always require a formal position, recognition, or compensation. Sometimes, the most meaningful contribution was the work done quietly, without expecting anything in return.",
+        "I regarded such service as a form of sadaqah, an offering made sincerely for the sake of Allah."
+      ]
+    },
+    {
+      heading: "Life as an OFW: Hardship and Brotherhood",
+      paragraphs: [
+        "Life in Jeddah was not without its difficulties.",
+        "There were long working hours, separation from loved ones, cultural loneliness, financial obligations, and memories that returned during quiet moments at night.",
+        "Living abroad meant learning to carry responsibilities while being physically distant from family and the familiar surroundings of home.",
+        "Yet the experience also brought unexpected friendships and brotherhood.",
+        "We celebrated Eid together. We supported one another through personal difficulties. We shared meals, coffee, prayers, laughter, and frustrations.",
+        "Among fellow migrants, I found a sense of unity that crossed nationalities and backgrounds. We were all working toward a better life, but many of us were also searching for meaning, companionship, and a sense of belonging.",
+        "Those relationships helped make the difficult years more bearable. They reminded me that even far from home, people could build a community through mutual understanding and support."
+      ]
+    },
+    {
+      heading: "The Spiritual Center of My Life",
+      paragraphs: [
+        "More than professional advancement, financial security, or technical achievement, Jeddah gave me opportunities to return to Allah again and again.",
+        "I performed Hajj almost every year and undertook Umrah frequently, sometimes with friends and sometimes alone.",
+        "Standing before the Ka'bah, I often found myself weeping quietly. It was not sadness. It was a feeling of release, a moment when the burdens carried through years of public service and personal struggle seemed to fall away.",
+        "It was there that I began to understand my departure from government service in a different light.",
+        "Leaving power was not necessarily a loss. It could also be a divine exchange.",
+        "The years in Jeddah gave me humility, clarity, knowledge, discipline, and a different understanding of leadership.",
+        "I had once occupied positions recognized by government. Now I was learning to value a form of service that required no title and sought no public recognition.",
+        "My spiritual life became the center around which the other parts of my life found their proper place."
+      ]
+    },
+    {
+      heading: "Sixteen Years of Quiet Reconstruction",
+      paragraphs: [
+        "From 2000 to 2016, Jeddah became my school.",
+        "I became more technically seasoned. I lived away from the political environment I had left behind. I deepened my faith, learned resilience from fellow migrants, practiced service without recognition, and rediscovered gratitude.",
+        "At the time, I did not fully realize what those years were preparing me for.",
+        "The work I was doing in servers, networks, websites, databases, and information systems was shaping the technical foundation for what would come later. The personal discipline I developed, together with the spiritual lessons of those years, was also preparing me for another chapter of service.",
+        "Eventually, the knowledge and experience I gained in Saudi Arabia would become important in the development of the eHajj System and, much later, the Maranao Digital Ecosystem.",
+        "Looking back, I no longer regard those sixteen years as an interruption in my public-service journey.",
+        "Jeddah was not exile.",
+        "It was preparation.",
+        "I had left government as a Planning Director and CESO, but I was being prepared to return home with a different set of skills, a renewed sense of purpose, and a deeper understanding of service.",
+        "The next chapter would bring me back to the Philippines, not as a politician or government director, but as a builder, a planner, a servant of pilgrims, and a bridge between tradition and technology."
+      ]
+    }
+  ],
+},
   {
     url: "/biography/ehajj",
     title: "Returning Home and eHajj",
