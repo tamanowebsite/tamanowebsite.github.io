@@ -356,15 +356,77 @@ const pages = [
       },
     ],
   },
-  {
-    url: "/biography/policy-and-governance",
-    title: "Policy and Governance",
-    heading: "Policy and Governance",
-    description:
-      "Government service, institutional development, planning, and leadership in Muslim Filipino affairs.",
-    content:
-      "This chapter will trace the next phase of my public service, including policy development, institutional responsibilities, and the work of shaping Muslim Filipino governance.",
+
+{
+  url: "/biography/policy-and-governance",
+  title: "Policy and Governance",
+  heading: "Policy and Governance: PCRDSP to OCIA",
+  description:
+    "The years of policy development, rural development planning, and the beginning of my service in Muslim Filipino governance.",
+  chapterNavigation: {
+    previousUrl: "/biography/first-steps-public-service/",
+    previousTitle: "Chapter 4: First Steps in Public Service"
   },
+  sections: [
+    {
+      heading: "Where Policy Meets the Realities of Rural Communities",
+      paragraphs: [
+        "Moving from SPDA into the Philippine Center for Rural Development Studies Program (PCRDSP) and later the Office of the Commissioner for Islamic Affairs (OCIA) marked a decisive turn in my career. If SPDA gave me technical grounding and PhilPA exposed me to administrative processes, PCRDSP and OCIA placed me directly where my identity and professional purpose converged: serving the needs of Muslim Filipinos at the national level.",
+        "When I joined PCRDSP, I began seeing policy work not just as research outputs but as a bridge between planning tables and the daily struggles of communities. The focus on rural development widened my understanding of why certain regions lagged behind, how political decisions shaped local outcomes, why development required patience and consistent follow-through, and how communities responded differently depending on their culture and identity.",
+        "PCRDSP taught me that policy must be both technically sound and socially grounded. A beautifully written program is meaningless if it does not touch the lived realities of the people it intends to serve."
+      ]
+    },
+    {
+      heading: "PCRDSP: Strengthening the Discipline of Planning",
+      paragraphs: [
+        "At PCRDSP, I learned to integrate socioeconomic data, community narratives, inter-agency coordination, program design discipline, and outcome-centered evaluation.",
+        "This combination strengthened my skills in strategic planning. It gave me a broader understanding of how research, institutional coordination, and program implementation must work together. These skills would later become essential in the restructuring of Muslim Affairs institutions."
+      ]
+    },
+    {
+      heading: "OCIA: Entering the Heart of Muslim Filipino Governance",
+      paragraphs: [
+        "In May 1981, I transferred to the Office of the Commissioner for Islamic Affairs (OCIA) as a Development Management Officer I. This was the moment my professional life truly aligned with my personal identity.",
+        "OCIA had a clear mission: to represent and address the concerns of Muslim Filipinos within the national government structure. But the mandate was only as strong as the institutional capacity behind it, and that capacity needed expansion, clarity, and leadership.",
+        "The early 1980s were a period of political complexity and institutional transition. OCIA was tasked with policy formulation, religious affairs, education, cultural preservation, and socioeconomic coordination for Muslim communities. The work was broad, sensitive, and often politically charged."
+      ]
+    },
+    {
+      heading: "The Work That Defined My Early Years in OCIA",
+      paragraphs: [
+        "My responsibilities grew rapidly. I worked on policy research, project development, program coordination, socioeconomic assessments, drafting organizational frameworks, and inter-agency negotiations.",
+        "I was often the youngest in the room, but age mattered little when the work demanded competence, professionalism, and grounded understanding.",
+        "Over time, I became involved in organizational restructuring efforts, analyzing weaknesses, proposing institutional reforms, and advocating for stronger representation for Muslim Filipinos."
+      ]
+    },
+    {
+      heading: "Institutional Transformation: OCIA to MMA",
+      paragraphs: [
+        "On May 31, 1981, OCIA was abolished and replaced by the Ministry of Muslim Affairs (MMA), which began full operations in January 1982. I was promoted to Senior Development Management Officer, a role that placed me at the core of program planning and policy coordination.",
+        "This transition was not simply a change of name. It reflected expanded mandates, broader national expectations, deeper engagement with local communities, and increased responsibility for institutional leadership.",
+        "As MMA emerged, I found myself involved in drafting structures, aligning programs with national policy directions, and ensuring that Muslim concerns were integrated into government plans."
+      ]
+    },
+    {
+      heading: "Lessons That Shaped My Leadership Approach",
+      paragraphs: [
+        "The early 1980s were demanding but formative. I learned four important lessons.",
+        "First, institutions evolve, and leaders must evolve with them. Bureaucracies change because of politics, but professionals must uphold continuity and integrity.",
+        "Second, policy without cultural understanding fails. Serving Muslim Filipinos required a deep appreciation of identity, faith, and social dynamics.",
+        "Third, technical competence earns respect across political lines. Even in complex environments, consistent work builds trust.",
+        "Finally, you do not lead by title, but by contribution. As a young officer, my influence grew from the quality of my work."
+      ]
+    },
+    {
+      heading: "The Beginning of a Long Journey in Muslim Filipino Governance",
+      paragraphs: [
+        "My years in PCRDSP and OCIA opened the path for nearly two decades of involvement in the institutional development of Muslim Affairs in the Philippines. These experiences prepared me for the organizational transitions ahead, from MMA to OMACC, and eventually to the Office on Muslim Affairs.",
+        "The road from Ranao had now led me into the core of national policy work. What began as technical research evolved into leadership responsibilities. As institutions around me transformed, I grew into roles that demanded not only skill but integrity and courage.",
+        "The next chapter would take me deeper into the bureaucracy, into the complexities of institutional restructuring, leadership challenges, and the evolution of Muslim Filipino governance."
+      ]
+    }
+  ]
+},
 
 {
   url: "/biography/jeddah-years",
