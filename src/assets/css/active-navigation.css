@@ -4,10 +4,10 @@
 .primary-nav > a.active,
 .nav-dropdown-heading > a.active {
   color: #a65335;
-  border-top: none;
-  border-bottom: none;
-  padding-top: 0;
-  padding-bottom: 0;
+  border-top: 2px solid #a65335;
+  border-bottom: 2px solid #a65335;
+  padding-top: 7px;
+  padding-bottom: 7px;
 }
 .dropdown-menu a.active {
   color: #a65335;
