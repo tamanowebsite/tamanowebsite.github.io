@@ -93,20 +93,42 @@
 
       <nav class="primary-nav" id="primary-navigation" aria-label="Main navigation">
         <a href="/" class="{% if page.url == '/' %}active{% endif %}">Home</a>
+        {# ==================================================
+           SECTION 01: MY LIFE DROPDOWN MENU
+           Master sequence for the memoir and biography pages.
+           Keep this order synchronized with my-life.js.
+           ================================================== #}
         <div class="nav-dropdown">
           <div class="nav-dropdown-heading">
-            <a href="/biography/" class="{% if page.url == '/biography/' or page.url.startsWith('/biography/') or page.url == '/the-road-from-ranao/' %}active{% endif %}" aria-haspopup="true">My Life</a>
+            <a href="/biography/00-my-life-overview/" class="{% if page.url.startsWith('/biography/') or page.url == '/the-road-from-ranao/' %}active{% endif %}" aria-haspopup="true">My Life</a>
             <button class="dropdown-toggle" type="button" aria-label="Open My Life submenu" aria-expanded="false" aria-controls="my-life-submenu"><span aria-hidden="true">▾</span></button>
           </div>
           <div class="dropdown-menu" id="my-life-submenu">
-            <a href="/biography/" class="{% if page.url == '/biography/' %}active{% endif %}">My Life Overview</a>
-            <a href="/biography/children-of-ranao/" class="{% if page.url == '/biography/children-of-ranao/' %}active{% endif %}">The Children of Ranao</a>
-            <a href="/biography/awakening-leadership/" class="{% if page.url == '/biography/awakening-leadership/' %}active{% endif %}">Awakening Leadership</a>
-            <a href="/biography/msu-and-manila/" class="{% if page.url == '/biography/msu-and-manila/' %}active{% endif %}">MSU Years and the Road to Manila</a>
-            <a href="/biography/first-steps-public-service/" class="{% if page.url == '/biography/first-steps-public-service/' %}active{% endif %}">First Steps in Public Service</a>
-            <a href="/biography/jeddah-years/" class="{% if page.url == '/biography/jeddah-years/' %}active{% endif %}">The Jeddah Years</a>
-            <a href="/biography/ehajj/" class="{% if page.url == '/biography/ehajj/' %}active{% endif %}">Returning Home and eHajj</a>
-            <a href="/biography/heritage-and-legacy/" class="{% if page.url == '/biography/heritage-and-legacy/' %}active{% endif %}">Heritage, Memory and Legacy</a>
+            {# SECTION 00: MY LIFE OVERVIEW #}
+            <a href="/biography/00-my-life-overview/" class="{% if page.url == '/biography/00-my-life-overview/' %}active{% endif %}">00. My Life Overview</a>
+            {# SECTION 01: THE CHILDREN OF RANAO #}
+            <a href="/biography/01-children-of-ranao/" class="{% if page.url == '/biography/01-children-of-ranao/' %}active{% endif %}">01. The Children of Ranao</a>
+            {# SECTION 02: AWAKENING LEADERSHIP #}
+            <a href="/biography/02-awakening-leadership/" class="{% if page.url == '/biography/02-awakening-leadership/' %}active{% endif %}">02. Awakening Leadership</a>
+            {# SECTION 03: MSU YEARS AND THE ROAD TO MANILA #}
+            <a href="/biography/03-msu-and-manila/" class="{% if page.url == '/biography/03-msu-and-manila/' %}active{% endif %}">03. MSU Years and the Road to Manila</a>
+            {# SECTION 04: FIRST STEPS IN PUBLIC SERVICE #}
+            <a href="/biography/04-first-steps-public-service/" class="{% if page.url == '/biography/04-first-steps-public-service/' %}active{% endif %}">04. First Steps in Public Service</a>
+            {# SECTION 05: POLICY AND GOVERNANCE #}
+            <a href="/biography/05-policy-and-governance/" class="{% if page.url == '/biography/05-policy-and-governance/' %}active{% endif %}">05. Policy and Governance</a>
+            {# SECTION 06: BUILDING MUSLIM INSTITUTIONS #}
+            <a href="/biography/06-building-muslim-institutions/" class="{% if page.url == '/biography/06-building-muslim-institutions/' %}active{% endif %}">06. Building Muslim Institutions</a>
+            {# SECTION 07: LEADERSHIP IN THE BUREAUCRACY #}
+            <a href="/biography/07-leadership-in-the-bureaucracy/" class="{% if page.url == '/biography/07-leadership-in-the-bureaucracy/' %}active{% endif %}">07. Leadership in the Bureaucracy</a>
+            {# SECTION 08: THE FORK IN THE ROAD #}
+            <a href="/biography/08-the-fork-in-the-road/" class="{% if page.url == '/biography/08-the-fork-in-the-road/' %}active{% endif %}">08. The Fork in the Road</a>
+            {# SECTION 09: THE JEDDAH YEARS #}
+            <a href="/biography/09-jeddah-years/" class="{% if page.url == '/biography/09-jeddah-years/' %}active{% endif %}">09. The Jeddah Years</a>
+            {# SECTION 10: RETURNING HOME AND eHAJJ #}
+            <a href="/biography/10-ehajj/" class="{% if page.url == '/biography/10-ehajj/' %}active{% endif %}">10. Returning Home and eHajj</a>
+            {# SECTION 11: HERITAGE, MEMORY AND LEGACY #}
+            <a href="/biography/11-heritage-and-legacy/" class="{% if page.url == '/biography/11-heritage-and-legacy/' %}active{% endif %}">11. Heritage, Memory and Legacy</a>
+            {# COMPLETE MEMOIR: SEPARATE PUBLICATION #}
             <a class="dropdown-featured-link {% if page.url == '/the-road-from-ranao/' %}active{% endif %}" href="/the-road-from-ranao/">The Road from Ranao</a>
           </div>
         </div>
