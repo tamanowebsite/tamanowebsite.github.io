@@ -3,22 +3,21 @@
 
 .primary-nav > a.active,
 .nav-dropdown-heading > a.active {
-  color: #A65335;
-  border-top: 2px solid #A65335;
-  border-bottom: 2px solid #A65335;
-  padding-top: 9px;
-  padding-bottom: 9px;
+  color: #a65335;
+  border-top: none;
+  border-bottom: none;
+  padding-top: 0;
+  padding-bottom: 0;
 }
-
 .dropdown-menu a.active {
-  color: #A65335;
+  color: #a65335;
   font-weight: 700;
-  border-top: 2px solid #A65335;
-  border-bottom: 2px solid #A65335;
-  background: #FBF7F1;
+  border-top: 2px solid #a65335;
+  border-bottom: 2px solid #a65335;
+  background: #fbf7f1;
 }
 
 .primary-nav > a.active:hover,
 .nav-dropdown-heading > a.active:hover {
-  color: #603B2E;
+  color: #603b2e;
 }

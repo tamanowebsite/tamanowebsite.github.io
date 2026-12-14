@@ -669,8 +669,8 @@ a {
   font-family: Verdana, sans-serif;
   font-size: 14px;
   color: var(--sepia);
-  font-weight: bold;
-  letter-spacing: 0.6px;
+  font-weight: normal;
+  letter-spacing: normal;
   transition: color 0.25s ease;
 }
 
@@ -1116,4 +1116,69 @@ a {
   .chapter-pagination-title {
     font-size: 16px;
   }
+}
+
+/* MY LIFE DROPDOWN: MOBILE NAVIGATION */
+@media (max-width: 760px) {
+  .nav-dropdown {
+    width: 100%;
+  }
+
+  .nav-dropdown-heading {
+    width: 100%;
+    justify-content: space-between;
+    border-top: 1px solid var(--border);
+  }
+
+  .nav-dropdown-heading > a {
+    flex: 1;
+    padding: 12px 5px;
+  }
+
+  .dropdown-toggle {
+    padding: 12px 15px;
+  }
+
+  .dropdown-menu {
+    position: static;
+    min-width: 0;
+    width: 100%;
+    padding: 0 0 6px 12px;
+    border: 0;
+    border-left: 2px solid var(--terracotta);
+    box-shadow: none;
+  }
+
+  .dropdown-menu a {
+    padding: 10px 14px;
+    white-space: normal;
+  }
+}
+
+/* SALSILA PAGE TITLE BAR */
+.salsila-title-bar {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  padding: 55px 20px;
+  text-align: center;
+  background: linear-gradient(115deg, #f1e6d6, #e9dccb, #f5ecdf);
+}
+
+.salsila-title-bar .container {
+  position: relative;
+  z-index: 1;
+}
+
+.salsila-title-bar h1 {
+  margin: 8px 0;
+  color: var(--sepia);
+  font-size: clamp(32px, 4vw, 44px);
+}
+
+.salsila-title-bar p:last-child {
+  color: var(--terracotta);
+  font-family: Verdana, sans-serif;
+  font-size: 12px;
+  letter-spacing: 2px;
 }
