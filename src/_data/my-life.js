@@ -1329,6 +1329,106 @@ const myLifePages = [
       },
     ],
   },
+
+  // CHAPTER 13: THE MARANAO DIGITAL ECOSYSTEM
+  {
+    url: "/biography/13-the-maranao-digital-ecosystem/",
+    title: "The Maranao Digital Ecosystem",
+    heading: "The Maranao Digital Ecosystem",
+    description:
+      "A personal vision of preserving Maranao identity, heritage, language, and faith through technology, digital platforms, and a lasting connection between generations.",
+    chapterNavigation: {
+      previousUrl:
+        "/biography/12-unrewarded-victories-and-silent-contributions/",
+      previousTitle: "Chapter 12: Unrewarded Victories & Silent Contributions",
+      nextUrl: "/biography/epilogue/",
+      nextTitle: "Epilogue",
+    },
+    sections: [
+      {
+        heading: "From Memory to Code, From Heritage to Platform",
+        paragraphs: [
+          "There comes a time in every life when the road behind you becomes clear, and the road ahead begins to reveal its deeper meaning.",
+          "For me, that moment is not defined by age, rank, or retirement. It is defined by one realization:",
+          "Everything I have done, every sacrifice, every choice, every lesson, was preparing me for one final service: to build a digital lifeline for the Maranao people.",
+          "Not a monument of stone. Not a record in paper. But a living system, breathing through code, accessible through screens, and carried across the world.",
+          "This is the Maranao Digital Ecosystem. And it is the most personal legacy I will ever build.",
+        ],
+      },
+      {
+        heading: "1. Preserving Maranao Identity in a Disappearing World",
+        paragraphs: [
+          "The world is moving fast. Languages are vanishing. Stories are being forgotten. Traditions are fading, not because they are unimportant, but because they are not being carried forward into the modern world.",
+          "I refuse to let that happen to the Maranao.",
+          "So, I began building:",
+          "Maranao Literature & Darangen Project: storing epics, poems, expressions, and wisdom.",
+          "Maranao Mini-Dictionary: protecting our words from extinction.",
+          "Qur’an Translation Mobile App: faith explained in our own tongue.",
+          "Cultural research and genealogy: identity made visible again.",
+          "These are not just archives. They are digital memory.",
+        ],
+        closing:
+          "INSIGHT: I am creating a digital salsila, a living lineage that does not fade with time. Even if villages disappear, even if elders fall silent, even if borders change, the Maranao voice will still speak through the screen.",
+      },
+      {
+        heading: "2. Technology as a Form of Service and Worship",
+        paragraphs: [
+          "When I worked on the eHajj system, I realized something powerful:",
+          "Technology can restore dignity. It can remove shame from long lines. It can replace confusion with clarity. It can give the poor the same access as the wealthy.",
+          "That is not just innovation. That is justice.",
+          "And so the ecosystem grew beyond culture into service:",
+          "eHajj: a system that modernized pilgrimage.",
+          "Ummah PH: digital community and empowerment.",
+          "Jobseeker ideas: livelihood and opportunity.",
+          "e-Services: access, visibility, and support.",
+          "Each idea comes from the same belief: If government and institutions are slow, then our own people must build faster.",
+        ],
+        closing:
+          "INSIGHT: For me, code is not software. It is sadaqah written in lines.",
+      },
+      {
+        heading: "3. A Digital Homeland for Maranaos Everywhere",
+        paragraphs: [
+          "Many Maranaos will never again walk the streets of Tugaya, Bacolod, or Marawi.",
+          "They are in America, Saudi Arabia, Australia, Europe, and all parts of the world.",
+          "But that does not mean they are no longer Maranao.",
+          "Through this ecosystem, they can learn their language, hear their stories, read their history, understand their faith, and feel connected again.",
+          "This is not just a website. It is a home you can enter from anywhere on earth.",
+        ],
+        closing:
+          "INSIGHT: I am not just building platforms. I am building a homeland without borders.",
+      },
+      {
+        heading: "What I Am Really Leaving Behind",
+        paragraphs: [
+          "I may not leave great wealth. I may not leave large properties. I may not leave political power.",
+          "But I am leaving something greater:",
+          "Meaning. Direction. Identity. Faith. Connection.",
+        ],
+      },
+      {
+        heading: "A Letter to the Young Maranao Generation",
+        paragraphs: [
+          "To you who are reading this in the future:",
+          "You may never know my face. You may never walk where I walked. But you are living what I dreamed.",
+          "Do not let your language disappear. Do not let your faith weaken. Do not let your history vanish.",
+          "Use technology, but never lose your roots. Build, but remember where you came from.",
+          "And most of all, carry your Maratabat with humility and strength.",
+          "Because identity is not given by the internet. It is protected by the heart.",
+        ],
+      },
+      {
+        heading: "Final Reflection",
+        paragraphs: [
+          "The road from Ranao led me through government halls, sacred mosques, foreign lands, digital codes, silent sacrifices, and unseen victories.",
+          "And now, it has led me here.",
+          "To a place where I am no longer only a writer of plans, or a builder of systems, or a servant of institutions.",
+          "I am a guardian of memory. I am a bridge between past and future. I am a voice for a people the world almost forgot.",
+          "And so I close this book not with an ending, but with a beginning.",
+        ],
+      },
+    ],
+  },
 ];
 
 module.exports = myLifePages;
