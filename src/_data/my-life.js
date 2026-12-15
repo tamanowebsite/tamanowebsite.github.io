@@ -1549,6 +1549,125 @@ const myLifePages = [
       },
     ],
   },
+
+  // CHRONOLOGICAL TIMELINE OF SERVICE
+  {
+    url: "/biography/chronological-timeline/",
+    title: "Chronological Timeline of Service",
+    heading: "Chronological Timeline of Service",
+    description:
+      "A chronological record of Ashary Tamano's life, education, public service, professional journey, and continuing contributions.",
+    chapterNavigation: {
+      previousUrl: "/biography/glossary/",
+      previousTitle: "Glossary of Terms",
+    },
+    sections: [
+      {
+        heading: "1956",
+        paragraphs: [
+          "Born in Tugaya, Lanao del Sur; raised in Bacolod Grande.",
+        ],
+      },
+      {
+        heading: "1961–1967",
+        paragraphs: [
+          "Elementary education in Bacolod Grande Central Elementary School (Valedictorian).",
+        ],
+      },
+      {
+        heading: "1967–1968",
+        paragraphs: [
+          "First year high school, Jamiatul Philippine Al-Islamia, Malabang.",
+        ],
+      },
+      {
+        heading: "1968–1972",
+        paragraphs: ["High school at Tugaya Institute (Valedictorian)."],
+      },
+      {
+        heading: "1972–1977",
+        paragraphs: [
+          "College education at Mindanao State University, BSBA–Economics.",
+        ],
+      },
+      {
+        heading: "1977",
+        paragraphs: [
+          "First job at Philippine National Bank, MSU Marawi branch.",
+        ],
+      },
+      {
+        heading: "1978",
+        paragraphs: [
+          "Moved to Manila; began MBA at Philippine Christian University (PCU).",
+        ],
+      },
+      {
+        heading: "1978–1981",
+        paragraphs: [
+          "Entered Southern Philippines Development Administration (SPDA); promoted to Research Assistant six months later.",
+        ],
+      },
+      {
+        heading: "1981",
+        paragraphs: [
+          "Transferred to the Office of the Commissioner for Islamic Affairs (OCIA) as DMO I.",
+        ],
+      },
+      {
+        heading: "1982",
+        paragraphs: [
+          "OCIA transformed into the Ministry of Muslim Affairs (MMA); promoted to Senior Development Management Officer.",
+        ],
+      },
+      {
+        heading: "1983",
+        paragraphs: [
+          "MMA reorganized into the Office on Muslim Affairs and Cultural Communities (OMACC).",
+        ],
+      },
+      {
+        heading: "1987",
+        paragraphs: [
+          "OMACC reorganized into the Office on Muslim Affairs (OMA). Promoted to Supervising Development Management Officer Chief, DMO)",
+        ],
+      },
+      {
+        heading: "1995",
+        paragraphs: ["Appointed Planning Director, OMA."],
+      },
+      {
+        heading: "1998–1999",
+        paragraphs: [
+          "Passed CESB MATB exams and requirements; conferred CESO IV rank.",
+        ],
+      },
+      {
+        heading: "2000",
+        paragraphs: ["Resigned from OMA; left for Jeddah, Saudi Arabia."],
+      },
+      {
+        heading: "2000–2016",
+        paragraphs: [
+          "Worked as eCommerce Manager (CAPSA) and IT Specialist (Fikra Group).",
+          "Performed Hajj annually; served the Filipino community abroad.",
+        ],
+      },
+      {
+        heading: "2016–2020s",
+        paragraphs: [
+          "Returned to the Philippines.",
+          "Conceptualized and developed the national eHajj system for NCMF.",
+        ],
+      },
+      {
+        heading: "Present",
+        paragraphs: [
+          "Continues to contribute to digital governance initiatives, cultural preservation projects, and community advocacy.",
+        ],
+      },
+    ],
+  },
 ];
 
 module.exports = myLifePages;
