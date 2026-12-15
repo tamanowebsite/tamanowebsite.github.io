@@ -1472,6 +1472,83 @@ const myLifePages = [
       },
     ],
   },
+
+  // GLOSSARY OF TERMS
+  {
+    url: "/biography/glossary/",
+    title: "Glossary of Terms",
+    heading: "Glossary of Terms",
+    description:
+      "A reference to key cultural, religious, and institutional terms used throughout The Road from Ranao.",
+    chapterNavigation: {
+      previousUrl: "/biography/epilogue/",
+      previousTitle: "Epilogue",
+      nextUrl: "/biography/chronological-timeline/",
+      nextTitle: "Chronological Timeline of Service",
+    },
+    sections: [
+      {
+        heading: "Maranao",
+        paragraphs: [
+          "An ethnolinguistic group native to the Lake Lanao region, known for a rich cultural heritage, distinct identity, and deep Islamic traditions.",
+        ],
+      },
+      {
+        heading: "Maratabat",
+        paragraphs: [
+          "A core Maranao value system centered on dignity, honor, and moral responsibility. It governs conduct, relationships, and community expectations.",
+        ],
+      },
+      {
+        heading: "Salsila",
+        paragraphs: [
+          "Genealogy or lineage; the ancestral record connecting present-day Maranaos to their forebears.",
+        ],
+      },
+      {
+        heading: "Kulintang",
+        paragraphs: [
+          "A traditional musical ensemble native to Southern Philippines, used in celebrations, rituals, and cultural ceremonies.",
+        ],
+      },
+      {
+        heading: "Hajj",
+        paragraphs: [
+          "The annual pilgrimage to Makkah, one of the five pillars of Islam and a deeply spiritual journey for all Muslims.",
+        ],
+      },
+      {
+        heading: "Umrah",
+        paragraphs: [
+          "A voluntary pilgrimage performed in Makkah, which can be undertaken at any time of the year.",
+        ],
+      },
+      {
+        heading: "CESO (Career Executive Service Officer)",
+        paragraphs: [
+          "A rank conferred to senior executives in the Philippine government after passing rigorous technical, managerial, and psychological assessments.",
+        ],
+      },
+      {
+        heading: "Planning Director",
+        paragraphs: [
+          "A leadership position in a government agency responsible for long-term planning, evaluation, policy design, and institutional development.",
+        ],
+      },
+      {
+        heading: "eHajj",
+        paragraphs: [
+          "A digital management system conceptualized and developed to modernize and streamline the Philippines’ Hajj application and monitoring processes.",
+        ],
+      },
+      {
+        heading: "NCMF (National Commission on Muslim Filipinos)",
+        paragraphs: [
+          "The Philippine government agency tasked to oversee matters related to Muslim Filipino welfare, including the Hajj pilgrimage.",
+        ],
+      },
+    ],
+  },
 ];
 
 module.exports = myLifePages;
