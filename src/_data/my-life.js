@@ -1560,6 +1560,8 @@ const myLifePages = [
     chapterNavigation: {
       previousUrl: "/biography/glossary/",
       previousTitle: "Glossary of Terms",
+      nextUrl: "/biography/photo-gallery/",
+      nextTitle: "Photo Gallery",
     },
     sections: [
       {
