@@ -1,0 +1,210 @@
+/* =========================================
+   SALSILA SIGNATURE READING WINDOW
+   ========================================= */
+
+.salsila-reading-window {
+  width: min(1000px, calc(100vw - 40px));
+  height: min(600px, calc(100dvh - 40px));
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  border: 1px solid #b99a60;
+  border-radius: 10px;
+  background: #fbf7f1;
+  color: #302f28;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.35);
+  overflow: hidden;
+}
+
+.salsila-reading-window[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.salsila-reading-window::backdrop {
+  background: rgba(12, 28, 22, 0.76);
+  backdrop-filter: blur(3px);
+}
+
+.reading-window-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 24px 32px 20px;
+  border-bottom: 1px solid #d8c49d;
+  background: #f4eee3;
+  flex-shrink: 0;
+}
+
+.reading-window-header .section-label {
+  margin: 0 0 8px;
+  color: #947541;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  font-weight: 700;
+}
+
+.reading-window-header h2 {
+  margin: 0;
+  color: #244c3d;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  line-height: 1.2;
+}
+
+#reading-window-subtitle {
+  margin: 8px 0 0;
+  color: #756b5e;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.reading-window-close {
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  border: 1px solid #c7b48e;
+  border-radius: 50%;
+  background: transparent;
+  color: #244c3d;
+  font-size: 1.8rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.reading-window-close:hover {
+  background: #244c3d;
+  color: #fff;
+}
+
+.reading-window-body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 28px 40px;
+  overscroll-behavior: contain;
+  scrollbar-color: #b99a60 #eee7dc;
+  scrollbar-width: thin;
+}
+
+/* Article content inside the reading window */
+
+.reading-window-body .chapter-content {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.reading-window-body .chapter-section {
+  margin-bottom: 30px;
+}
+
+.reading-window-body .chapter-section h2 {
+  color: #244c3d;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.45rem;
+  line-height: 1.3;
+  margin-bottom: 14px;
+}
+
+.reading-window-body .chapter-section p {
+  color: #403c34;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.04rem;
+  line-height: 1.85;
+  margin-bottom: 16px;
+}
+
+.reading-window-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 16px 32px;
+  border-top: 1px solid #d8c49d;
+  background: #f4eee3;
+  flex-shrink: 0;
+}
+
+.reading-window-footer span {
+  color: #947541;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.reading-window-close-button {
+  padding: 11px 24px;
+  border: 1px solid #244c3d;
+  border-radius: 4px;
+  background: #244c3d;
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.reading-window-close-button:hover {
+  background: #18382c;
+}
+
+.reading-window-error {
+  color: #9b382e;
+  text-align: center;
+  padding: 30px 10px;
+}
+
+body.reading-window-open {
+  overflow: hidden;
+}
+
+/* Mobile layout */
+
+@media (max-width: 700px) {
+  .salsila-reading-window {
+    width: calc(100vw - 16px);
+    height: calc(100dvh - 16px);
+    border-radius: 7px;
+  }
+
+  .reading-window-header {
+    padding: 18px 18px 16px;
+    gap: 12px;
+  }
+
+  .reading-window-body {
+    padding: 22px 20px;
+  }
+
+  .reading-window-body .chapter-section p {
+    font-size: 1rem;
+    line-height: 1.75;
+  }
+
+  .reading-window-footer {
+    padding: 14px 18px;
+  }
+
+  .reading-window-footer span {
+    font-size: 0.58rem;
+  }
+
+  .reading-window-close-button {
+    padding: 10px 16px;
+  }
+}
+
+@media (max-width: 420px) {
+  .reading-window-footer {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .reading-window-close-button {
+    width: 100%;
+  }
+}
