@@ -1107,7 +1107,7 @@ const myLifePages = [
 
   {
     // CHAPTER 11: REFLECTIONS ON LEADERSHIP AND NATION-BUILDING
-    url: "/biography/11-reflections-on-leadership-and-nation-building",
+    url: "/biography/11-heritage-and-legacy/",
     title: "Reflections on Leadership and Nation-Building",
     heading: "Reflections on Leadership and Nation-Building",
     description:
