@@ -1335,3 +1335,91 @@ a {
     font-size: 12px;
   }
 }
+
+/* SALSILA: TWO FEATURED ANCESTRAL NARRATIVES */
+
+.salsila-featured-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.salsila-featured-grid .salsila-featured-card {
+  display: grid;
+  grid-template-columns: 42% 58%;
+  min-width: 0;
+  margin: 0;
+}
+
+.salsila-featured-grid .salsila-feature-image {
+  min-height: 340px;
+  overflow: hidden;
+}
+
+.salsila-featured-grid .salsila-feature-image img {
+  width: 100%;
+  height: 100%;
+  min-height: 340px;
+  object-fit: cover;
+}
+
+.salsila-featured-grid .salsila-feature-content {
+  padding: 28px 24px;
+  min-width: 0;
+}
+
+.salsila-featured-grid .salsila-feature-content h2 {
+  margin: 12px 0 16px;
+  color: var(--sepia);
+  font-size: clamp(21px, 2vw, 28px);
+  line-height: 1.25;
+}
+
+.salsila-featured-grid .salsila-feature-content p:not(.section-label) {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.salsila-feature-placeholder {
+  background:
+    radial-gradient(
+      ellipse at center,
+      rgba(240, 196, 159, 0.22),
+      transparent 60%
+    ),
+    linear-gradient(145deg, #263e35, #49624e 55%, #806044);
+}
+
+.salsila-feature-placeholder::before {
+  border-color: rgba(240, 196, 159, 0.5);
+}
+
+.salsila-feature-placeholder span {
+  line-height: 1.9;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+@media (max-width: 1050px) {
+  .salsila-featured-grid {
+    grid-template-columns: 1fr;
+    max-width: 760px;
+  }
+}
+
+@media (max-width: 600px) {
+  .salsila-featured-grid .salsila-featured-card {
+    grid-template-columns: 1fr;
+  }
+
+  .salsila-featured-grid .salsila-feature-image,
+  .salsila-featured-grid .salsila-feature-image img {
+    min-height: 260px;
+  }
+
+  .salsila-featured-grid .salsila-feature-content {
+    padding: 28px 24px;
+  }
+}
