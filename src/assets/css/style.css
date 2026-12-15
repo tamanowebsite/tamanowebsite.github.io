@@ -1219,16 +1219,27 @@ a {
   font-size: 12px;
   letter-spacing: 2px;
 }
-/* PHOTO GALLERY */
+
+/* PHOTO GALLERY: CENTERED PRESENTATION */
+
+.photo-gallery-section > h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
 
 .photo-gallery-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 28px;
-  margin: 30px 0 55px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 520px));
+  justify-content: center;
+  justify-items: center;
+  gap: 30px;
+  margin: 30px auto 55px;
+  width: 100%;
 }
 
 .photo-gallery-item {
+  width: 100%;
+  max-width: 520px;
   margin: 0;
   padding: 12px;
   background: var(--white);
@@ -1254,7 +1265,7 @@ a {
 
 @media (max-width: 760px) {
   .photo-gallery-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 520px);
     gap: 22px;
   }
 }
