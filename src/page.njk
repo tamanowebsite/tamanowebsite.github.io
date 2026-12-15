@@ -37,7 +37,15 @@ eleventyComputed:
   <div class="photo-gallery-grid">
     {% for photo in section.images %}
       <figure class="photo-gallery-item">
-        <img src="{{ photo.src }}" alt="{{ photo.alt }}" loading="lazy">
+        <img
+  src="{{ photo.src }}"
+  alt="{{ photo.alt }}"
+  loading="lazy"
+  class="gallery-lightbox-trigger"
+  data-full="{{ photo.src }}"
+  tabindex="0"
+  role="button"
+  aria-label="View larger image: {{ photo.alt }}">
         {% if photo.caption %}
           <figcaption>{{ photo.caption }}</figcaption>
         {% endif %}
@@ -58,6 +66,11 @@ eleventyComputed:
           {% endif %}
           {% if section.closing %}<p>{{ section.closing }}</p>{% endif %}
         </section>
+        <div id="photo-lightbox" class="photo-lightbox" aria-hidden="true">
+  <button class="lightbox-close" aria-label="Close">&times;</button>
+  <img src="" alt="">
+  <p class="lightbox-caption"></p>
+</div>
       {% endfor %}
     </article>
   {% else %}
@@ -91,3 +104,4 @@ eleventyComputed:
     {% endif %}
   </nav>
 {% endif %}
+<script src="/assets/js/photo-gallery.js"></script>

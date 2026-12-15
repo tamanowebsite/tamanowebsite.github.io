@@ -1269,3 +1269,69 @@ a {
     gap: 22px;
   }
 }
+
+/* PHOTO GALLERY LIGHTBOX */
+
+.gallery-lightbox-trigger {
+  cursor: zoom-in;
+}
+
+.photo-lightbox {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  inset: 0;
+  background: rgba(15, 20, 18, 0.94);
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 45px 25px;
+}
+
+.photo-lightbox.active {
+  display: flex;
+}
+
+.photo-lightbox img {
+  max-width: 92vw;
+  max-height: 82vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  box-shadow: 0 8px 35px rgba(0, 0, 0, 0.4);
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 15px;
+  right: 28px;
+  border: none;
+  background: transparent;
+  color: white;
+  font-size: 42px;
+  cursor: pointer;
+}
+
+.lightbox-caption {
+  color: white;
+  text-align: center;
+  max-width: 850px;
+  margin-top: 18px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+@media (max-width: 640px) {
+  .photo-lightbox {
+    padding: 55px 15px;
+  }
+
+  .photo-lightbox img {
+    max-width: 95vw;
+    max-height: 75vh;
+  }
+
+  .lightbox-caption {
+    font-size: 12px;
+  }
+}
