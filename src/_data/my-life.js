@@ -1429,6 +1429,49 @@ const myLifePages = [
       },
     ],
   },
+
+  // EPILOGUE: FAITH
+  {
+    url: "/biography/epilogue/",
+    title: "Epilogue",
+    heading: "Epilogue",
+    description:
+      "A final reflection on faith, the guiding force throughout a lifetime of learning, public service, sacrifice, spiritual renewal, and service to the people.",
+    chapterNavigation: {
+      previousUrl: "/biography/13-the-maranao-digital-ecosystem/",
+      previousTitle: "Chapter 13: The Maranao Digital Ecosystem",
+      nextUrl: "/biography/glossary/",
+      nextTitle: "Glossary of Terms",
+    },
+    sections: [
+      {
+        heading: "FAITH",
+        paragraphs: [
+          "When I search my heart for a single word that gathers every chapter of my life, from Tugaya to Marawi, from Manila to Jeddah, from silence to service, from struggle to renewal, I find it rising above every other:",
+          "FAITH.",
+          "It was faith that carried me as a young man, far from home, stepping into unknown classrooms and unfamiliar cities.",
+          "It was faith that kept me honest in the corridors of power, where temptation disguised itself as opportunity.",
+          "It was faith that gave me the strength to walk away from status when my conscience demanded peace.",
+          "It was faith that rebuilt me in a foreign land, kneeling before Allah in cities not my own, yet deeply familiar to my soul.",
+          "Faith did not remove hardship. But it gave meaning to every hardship.",
+          "Faith did not make the road easy. But it made the purpose clear.",
+          "In moments of loneliness, it became my companion.",
+          "In moments of uncertainty, it became my compass.",
+          "In moments of gratitude, it became my prayer.",
+          "If anything in my life is to be remembered, let it not be my titles, my achievements, or my positions. Let it be this:",
+        ],
+      },
+      {
+        heading: "A LIFE OF FAITH AND SERVICE",
+        paragraphs: [
+          "I tried, in my own quiet way, to walk in sincerity before Allah, and to serve His people as best I could.",
+          "And so, I end not with pride, nor regret, nor longing, but with peace.",
+          "Because a man who lives with faith, and leaves behind a life of honest service, has never truly lost his way.",
+        ],
+        closing: "— Ashary Tamano",
+      },
+    ],
+  },
 ];
 
 module.exports = myLifePages;
