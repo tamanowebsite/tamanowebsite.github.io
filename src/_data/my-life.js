@@ -1105,19 +1105,141 @@ const myLifePages = [
     ],
   },
 
-  // SECTION 11: HERITAGE, MEMORY AND LEGACY
   {
-    url: "/biography/11-heritage-and-legacy",
-    title: "Heritage, Memory and Legacy",
-    heading: "Heritage, Memory and Legacy",
+    // CHAPTER 11: REFLECTIONS ON LEADERSHIP AND NATION-BUILDING
+    url: "/biography/11-reflections-on-leadership-and-nation-building",
+    title: "Reflections on Leadership and Nation-Building",
+    heading: "Reflections on Leadership and Nation-Building",
     description:
-      "Reflections on leadership, quiet contributions, family, and the Maranao Digital Ecosystem.",
-    content:
-      "These reflections bring together lessons on integrity, service, faith, and nation-building, including contributions that went unrecognized, the preservation of Maranao identity, and the vision of a digital homeland for Maranaos everywhere.",
+      "A personal reflection on integrity, quiet nation-building, faith, technology, and the principles that give leadership its lasting meaning.",
+
     chapterNavigation: {
-      previousUrl: "/biography/10-ehajj/",
+      previousUrl: "/biography/10-ehajj",
       previousTitle: "Chapter 10: Returning Home and eHajj",
+      nextUrl: "/biography/12-unrewarded-victories-and-silent-contributions",
+      nextTitle: "Chapter 12: Unrewarded Victories and Silent Contributions",
     },
+
+    sections: [
+      {
+        heading: "Where Past Becomes Meaning and Meaning Becomes Legacy",
+        paragraphs: [
+          "As I look back on the long road that began in the quiet lakeside communities of Tugaya and Bacolod Grande, passed through the rigid halls of Manila’s bureaucracy, stretched across the deserts of Jeddah, and finally led me back home through the work of digital transformation, I no longer see a sequence of positions.",
+          "I see a series of moments.",
+          "Moments of fear, of courage, of silence, of pressure, of faith.",
+          "Moments that shaped not only a career, but a conscience.",
+          "Leadership, I have learned, is not about being remembered.",
+          "It is about leaving something better than you found it.",
+        ],
+      },
+      {
+        heading: "Integrity as the Core of Leadership",
+        paragraphs: [
+          "If I were to distill my entire life of public service into a single word, it would be integrity.",
+          "Integrity is not loud. It does not announce itself. It lives quietly in decisions that most people never witness:",
+          "• Telling the truth when no one is watching.",
+          "• Refusing the gift that was never officially offered.",
+          "• Choosing the longer, correct path over the short, crooked one.",
+          "• Submitting the real report instead of the “edited” version.",
+          "• Walking away from power when compromise is expected.",
+          "In SPDA, it meant not altering data to please superiors. In OMA, it meant defending budgets that truly served communities. In Jeddah, it meant doing my work honestly, even when no one knew my former rank.",
+          "And when I finally left government, integrity meant this: not staying simply because I could, but leaving because I must.",
+          "Titles can be inherited. Positions can be replaced. But a name lost to dishonor can never be restored.",
+        ],
+      },
+      {
+        heading: "The Silent Work of Nation-Building",
+        paragraphs: [
+          "There is a version of history that glorifies presidents, generals, ministers, and politicians. But the real nation is built by people no one remembers by name.",
+          "People who stay late to fix reports. People who double-check figures. People who explain a form to a confused citizen. People who refuse to be lazy even when no one is strict. People who correct a mistake even if it is not theirs.",
+          "I worked with many such people in MMA, OMACC, and OMA. They were not famous. They were not celebrated. But they were the invisible pillars of the nation.",
+          "Nation-building is not always dramatic. Most of it happens:",
+          "• In planning documents.",
+          "• In budget proposals.",
+          "• In feasibility studies.",
+          "• In correction marks on a file.",
+          "• In the quiet refusal to sign a wrong paper.",
+          "Yet every small honest act strengthens the foundation of a country. And every dishonest one weakens it.",
+        ],
+      },
+      {
+        heading: "The Years That Were Quietly Preparing Me",
+        paragraphs: [
+          "Looking back, I now understand that the long, silent years in Jeddah, spent building networks, securing systems, auditing data, managing servers, designing websites, and serving communities without recognition, were never just employment.",
+          "They were preparation.",
+          "Each error corrected, each server secured, each system designed, each certification earned, MCSA, MCP, CISA, had been shaping my mind and my spirit for a greater task I could not yet see.",
+          "Those years, filled with discipline and devotion, were quietly preparing me for the moment when the Ummah would once again need not just a servant, but a systems-builder, someone who could transform faith into function.",
+          "Only later would I realize: Allah was preparing me long before I ever knew I was needed.",
+        ],
+      },
+      {
+        heading: "Technology as a Tool for Justice",
+        paragraphs: [
+          "When I began building and conceptualizing the eHajj System, I did not see it as a technological project. I saw it as an act of justice.",
+          "I had witnessed, for decades, how long lines burdened the elderly, unclear processes confused pilgrims, fixers exploited the weak, paperwork was lost or altered, delays meant missed opportunities, and favoritism replaced fairness.",
+          "And I knew that technology, when designed with integrity, could correct much of this.",
+          "Digital systems can reduce corruption, remove unnecessary intermediaries, create transparency, shorten suffering, protect the vulnerable, guarantee fairness, and restore dignity.",
+          "Good governance is not just law. It is structure. And structure, when built correctly, becomes mercy.",
+          "The eHajj System was not only a platform. It was a protection. A shield against abuse. A guide for transparency. A prayer in the form of code.",
+        ],
+      },
+      {
+        heading: "Faith as My True Supervisor",
+        paragraphs: [
+          "Throughout my journey, whether in a Manila office, a Jeddah server room, or a pilgrimage office filled with anxious faces, I did not feel truly accountable to any superior but Allah.",
+          "When pressure became intense, faith gave me patience. When recognition came, faith gave me humility. When I faced temptation, faith gave me restraint.",
+          "Faith reminded me again and again: leadership is temporary, accountability is eternal.",
+          "It transformed my understanding of service into an act of worship: amal salih disguised as daily work.",
+          "And it is for that reason that I always say: I was not working for government alone. I was serving for Allah.",
+        ],
+      },
+      {
+        heading: "On Walking Away: A Necessary End, A Divine Beginning",
+        paragraphs: [
+          "One of the most misunderstood moments of my life was when I resigned from OMA at the height of my career.",
+          "Many saw it as loss. Few understood it as protection.",
+          "Yet that single decision saved me from becoming someone I never wanted to be.",
+          "It gave me back my silence. It gave me back my prayer. It gave me back my conscience. It gave me back my soul.",
+          "And it prepared me to give even more, not as a politician, but as a builder, a mentor, a guide, and a designer of systems for future generations.",
+          "Sometimes, the most courageous act of leadership is not rising. It is stepping down.",
+        ],
+      },
+      {
+        heading: "Lessons for the Next Generation",
+        paragraphs: [
+          "If my words survive me, I pray they carry this guidance to those who will walk after me:",
+          "• Serve with sincerity.",
+          "• Protect your name.",
+          "• Learn without pride.",
+          "• Hold your faith close.",
+          "• Use technology wisely.",
+          "• Defend what is right, even alone.",
+          "• Choose conscience over convenience.",
+          "• Remember where you came from.",
+          "Great leaders do not stand above others. They stand for others.",
+        ],
+      },
+      {
+        heading: "The Road from Ranao Continues",
+        paragraphs: [
+          "I remain a son of Ranao.",
+          "Shaped by its waters, humbled by its stories, strengthened by its people, guided by its faith.",
+          "Everything I became was born there.",
+          "And everything I continue to build, whether through systems, mentoring, writing, or quiet advocacy, is still an extension of that beginning.",
+          "My journey is not complete.",
+          "It continues through my children and grandchildren, through the communities I helped touch, through every pilgrim who experiences dignity because of a fair system, and through every young mind that chooses integrity over ease.",
+        ],
+      },
+      {
+        heading: "A Final Reflection",
+        paragraphs: [
+          "Leadership is not measured by the positions you hold.",
+          "It is measured by the principles you refuse to abandon when no one is watching.",
+          "If my life has any worth, it is not in what I gained, but in what I chose not to betray.",
+          "The road from Ranao has been long and winding, but it has always led, quietly, steadily, faithfully, toward service.",
+        ],
+      },
+    ],
   },
 ];
 
