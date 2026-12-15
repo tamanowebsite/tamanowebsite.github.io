@@ -103,34 +103,63 @@
             <a href="/biography/" class="{% if page.url.startsWith('/biography/') or page.url == '/the-road-from-ranao/' %}active{% endif %}" aria-haspopup="true">My Life</a>
             <button class="dropdown-toggle" type="button" aria-label="Open My Life submenu" aria-expanded="false" aria-controls="my-life-submenu"><span aria-hidden="true">▾</span></button>
           </div>
-          <div class="dropdown-menu" id="my-life-submenu">
-            {# SECTION 00: MY LIFE OVERVIEW #}
-            <a href="/biography/" class="{% if page.url == '/biography/00-my-life-overview/' %}active{% endif %}">00. My Life Overview</a>
-            {# SECTION 01: THE CHILDREN OF RANAO #}
-            <a href="/biography/01-children-of-ranao/" class="{% if page.url == '/biography/01-children-of-ranao/' %}active{% endif %}">01. The Children of Ranao</a>
-            {# SECTION 02: AWAKENING LEADERSHIP #}
-            <a href="/biography/02-awakening-leadership/" class="{% if page.url == '/biography/02-awakening-leadership/' %}active{% endif %}">02. Awakening Leadership</a>
-            {# SECTION 03: MSU YEARS AND THE ROAD TO MANILA #}
-            <a href="/biography/03-msu-and-manila/" class="{% if page.url == '/biography/03-msu-and-manila/' %}active{% endif %}">03. MSU Years and the Road to Manila</a>
-            {# SECTION 04: FIRST STEPS IN PUBLIC SERVICE #}
-            <a href="/biography/04-first-steps-public-service/" class="{% if page.url == '/biography/04-first-steps-public-service/' %}active{% endif %}">04. First Steps in Public Service</a>
-            {# SECTION 05: POLICY AND GOVERNANCE #}
-            <a href="/biography/05-policy-and-governance/" class="{% if page.url == '/biography/05-policy-and-governance/' %}active{% endif %}">05. Policy and Governance</a>
-            {# SECTION 06: BUILDING MUSLIM INSTITUTIONS #}
-            <a href="/biography/06-building-muslim-institutions/" class="{% if page.url == '/biography/06-building-muslim-institutions/' %}active{% endif %}">06. Building Muslim Institutions</a>
-            {# SECTION 07: LEADERSHIP IN THE BUREAUCRACY #}
-            <a href="/biography/07-leadership-in-the-bureaucracy/" class="{% if page.url == '/biography/07-leadership-in-the-bureaucracy/' %}active{% endif %}">07. Leadership in the Bureaucracy</a>
-            {# SECTION 08: THE FORK IN THE ROAD #}
-            <a href="/biography/08-the-fork-in-the-road/" class="{% if page.url == '/biography/08-the-fork-in-the-road/' %}active{% endif %}">08. The Fork in the Road</a>
-            {# SECTION 09: THE JEDDAH YEARS #}
-            <a href="/biography/09-jeddah-years/" class="{% if page.url == '/biography/09-jeddah-years/' %}active{% endif %}">09. The Jeddah Years</a>
-            {# SECTION 10: RETURNING HOME AND eHAJJ #}
-            <a href="/biography/10-ehajj/" class="{% if page.url == '/biography/10-ehajj/' %}active{% endif %}">10. Returning Home and eHajj</a>
-            {# SECTION 11: HERITAGE, MEMORY AND LEGACY #}
-            <a href="/biography/11-heritage-and-legacy/" class="{% if page.url == '/biography/11-heritage-and-legacy/' %}active{% endif %}">11. Heritage, Memory and Legacy</a>
-            {# COMPLETE MEMOIR: SEPARATE PUBLICATION #}
-            <a class="dropdown-featured-link {% if page.url == '/the-road-from-ranao/' %}active{% endif %}" href="/the-road-from-ranao/">The Road from Ranao</a>
-          </div>
+          
+<div class="dropdown-menu" id="my-life-submenu">
+  {# SECTION 00: MY LIFE OVERVIEW #}
+  <a href="/biography/" class="{% if page.url == '/biography/' %}active{% endif %}">00. My Life Overview</a>
+
+  {# CHAPTER 01 #}
+  <a href="/biography/01-children-of-ranao/" class="{% if page.url == '/biography/01-children-of-ranao/' %}active{% endif %}">01. The Children of Ranao</a>
+
+  {# CHAPTER 02 #}
+  <a href="/biography/02-awakening-leadership/" class="{% if page.url == '/biography/02-awakening-leadership/' %}active{% endif %}">02. Awakening Leadership</a>
+
+  {# CHAPTER 03 #}
+  <a href="/biography/03-msu-and-manila/" class="{% if page.url == '/biography/03-msu-and-manila/' %}active{% endif %}">03. MSU Years and the Road to Manila</a>
+
+  {# CHAPTER 04 #}
+  <a href="/biography/04-first-steps-public-service/" class="{% if page.url == '/biography/04-first-steps-public-service/' %}active{% endif %}">04. First Steps in Public Service</a>
+
+  {# CHAPTER 05 #}
+  <a href="/biography/05-policy-and-governance/" class="{% if page.url == '/biography/05-policy-and-governance/' %}active{% endif %}">05. Policy and Governance</a>
+
+  {# CHAPTER 06 #}
+  <a href="/biography/06-building-muslim-institutions/" class="{% if page.url == '/biography/06-building-muslim-institutions/' %}active{% endif %}">06. Building Muslim Institutions</a>
+
+  {# CHAPTER 07 #}
+  <a href="/biography/07-leadership-in-the-bureaucracy/" class="{% if page.url == '/biography/07-leadership-in-the-bureaucracy/' %}active{% endif %}">07. Leadership in the Bureaucracy</a>
+
+  {# CHAPTER 08 #}
+  <a href="/biography/08-the-fork-in-the-road/" class="{% if page.url == '/biography/08-the-fork-in-the-road/' %}active{% endif %}">08. The Fork in the Road</a>
+
+  {# CHAPTER 09 #}
+  <a href="/biography/09-jeddah-years/" class="{% if page.url == '/biography/09-jeddah-years/' %}active{% endif %}">09. The Jeddah Years</a>
+
+  {# CHAPTER 10 #}
+  <a href="/biography/10-ehajj/" class="{% if page.url == '/biography/10-ehajj/' %}active{% endif %}">10. Returning Home and eHajj</a>
+
+  {# CHAPTER 11 #}
+  <a href="/biography/11-heritage-and-legacy/" class="{% if page.url == '/biography/11-heritage-and-legacy/' %}active{% endif %}">11. Heritage, Memory and Legacy</a>
+
+  {# CHAPTER 12 #}
+  <a href="/biography/12-unrewarded-victories-and-silent-contributions/" class="{% if page.url == '/biography/12-unrewarded-victories-and-silent-contributions/' %}active{% endif %}">12. Unrewarded Victories &amp; Silent Contributions</a>
+
+  {# CHAPTER 13 #}
+  <a href="/biography/13-the-maranao-digital-ecosystem/" class="{% if page.url == '/biography/13-the-maranao-digital-ecosystem/' %}active{% endif %}">13. The Maranao Digital Ecosystem</a>
+
+  {# EPILOGUE #}
+  <a href="/biography/epilogue/" class="{% if page.url == '/biography/epilogue/' %}active{% endif %}">Epilogue</a>
+
+  {# GLOSSARY #}
+  <a href="/biography/glossary/" class="{% if page.url == '/biography/glossary/' %}active{% endif %}">Glossary of Terms</a>
+
+  {# CHRONOLOGICAL TIMELINE #}
+  <a href="/biography/chronological-timeline/" class="{% if page.url == '/biography/chronological-timeline/' %}active{% endif %}">Chronological Timeline of Service</a>
+
+  {# COMPLETE MEMOIR: SEPARATE PUBLICATION #}
+  <a class="dropdown-featured-link {% if page.url == '/the-road-from-ranao/' %}active{% endif %}" href="/the-road-from-ranao/">The Road from Ranao</a>
+</div>
+
         </div>
 
         <a href="/salsila/" class="{% if page.url.startsWith('/salsila/') %}active{% endif %}">Salsila</a>
