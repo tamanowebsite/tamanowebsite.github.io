@@ -3,6 +3,9 @@
    ========================================= */
 
 .salsila-reading-window {
+  position: fixed;
+  inset: 0;
+  margin: auto;
   width: min(1000px, calc(100vw - 40px));
   height: min(600px, calc(100dvh - 40px));
   max-width: none;
@@ -71,7 +74,9 @@
   font-size: 1.8rem;
   line-height: 1;
   cursor: pointer;
-  transition: background 0.2s ease, color 0.2s ease;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
 }
 
 .reading-window-close:hover {
@@ -152,6 +157,30 @@
   background: #18382c;
 }
 
+.reading-window-nav-button {
+  padding: 11px 18px;
+  border: 1px solid #b99a60;
+  border-radius: 4px;
+  background: transparent;
+  color: #244c3d;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+.reading-window-nav-button:hover:not(:disabled) {
+  background: #244c3d;
+  color: #fff;
+}
+
+.reading-window-nav-button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
 .reading-window-error {
   color: #9b382e;
   text-align: center;
@@ -184,9 +213,9 @@ body.reading-window-open {
     font-size: 1rem;
     line-height: 1.75;
   }
-
   .reading-window-footer {
     padding: 14px 18px;
+    gap: 10px;
   }
 
   .reading-window-footer span {
@@ -207,4 +236,12 @@ body.reading-window-open {
   .reading-window-close-button {
     width: 100%;
   }
+  .reading-window-nav-button {
+    width: 100%;
+  }
+}
+
+.reading-window-nav-button {
+  padding: 10px 12px;
+  font-size: 0.75rem;
 }

@@ -1,26 +1,51 @@
 document.addEventListener("DOMContentLoaded", () => {
-  const openButton = document.getElementById("legacy-article-open");
+  const articleLinks = Array.from(
+    document.querySelectorAll(".salsila-featured-card .salsila-feature-link"),
+  );
+
   const dialog = document.getElementById("salsila-reading-window");
   const closeTop = document.getElementById("reading-window-x");
   const closeBottom = document.getElementById("reading-window-close-bottom");
+  const previousButton = document.getElementById("reading-window-previous");
+  const nextButton = document.getElementById("reading-window-next");
   const content = document.getElementById("reading-window-content");
   const title = document.getElementById("reading-window-title");
   const subtitle = document.getElementById("reading-window-subtitle");
 
-  if (!openButton || !dialog || !content) return;
+  if (
+    !articleLinks.length ||
+    !dialog ||
+    !closeTop ||
+    !closeBottom ||
+    !previousButton ||
+    !nextButton ||
+    !content ||
+    !title ||
+    !subtitle
+  ) {
+    return;
+  }
 
-  const articleUrl = "/salsila/legacy-of-three-homelands/";
+  let currentIndex = 0;
 
-  async function openArticle(event) {
-    event.preventDefault();
+  async function loadArticle(index) {
+    if (index < 0 || index >= articleLinks.length) return;
 
-    dialog.showModal();
+    currentIndex = index;
+
+    if (!dialog.open) {
+      dialog.showModal();
+    }
+
     document.body.classList.add("reading-window-open");
 
     content.innerHTML = "<p>Loading article...</p>";
 
+    previousButton.disabled = index === 0;
+    nextButton.disabled = index === articleLinks.length - 1;
+
     try {
-      const response = await fetch(articleUrl);
+      const response = await fetch(articleLinks[index].href);
 
       if (!response.ok) {
         throw new Error("Unable to load the article.");
@@ -30,33 +55,34 @@ document.addEventListener("DOMContentLoaded", () => {
       const parser = new DOMParser();
       const articleDocument = parser.parseFromString(html, "text/html");
 
-      const articleHeading = articleDocument.querySelector(
-        ".legacy-section h2"
-      );
+      const articleHeading =
+        articleDocument.querySelector(".legacy-section h2");
 
       const articleDescription = articleDocument.querySelector(
-        ".legacy-section p:last-child"
+        ".legacy-section p:last-child",
       );
 
-      const articleContent = articleDocument.querySelector(
-        ".chapter-content"
-      );
+      const articleContent = articleDocument.querySelector(".chapter-content");
 
       if (!articleContent) {
         throw new Error("Article content was not found.");
       }
 
-      title.textContent = articleHeading
-        ? articleHeading.textContent
-        : "Legacy of Three Homelands";
+      const card = articleLinks[index].closest(".salsila-featured-card");
+      const cardHeading = card?.querySelector("h2");
+      const cardDescription = card?.querySelector(
+        ".salsila-feature-content > p:not(.section-label)",
+      );
 
-      subtitle.textContent = articleDescription
-        ? articleDescription.textContent
-        : "";
+      title.textContent =
+        articleHeading?.textContent ||
+        cardHeading?.textContent ||
+        "SALSILA Article";
 
-      content.innerHTML = "";
-      content.appendChild(articleContent.cloneNode(true));
+      subtitle.textContent =
+        articleDescription?.textContent || cardDescription?.textContent || "";
 
+      content.replaceChildren(articleContent.cloneNode(true));
       content.scrollTop = 0;
     } catch (error) {
       content.innerHTML = `
@@ -64,6 +90,7 @@ document.addEventListener("DOMContentLoaded", () => {
           The article could not be loaded. Please try again.
         </p>
       `;
+
       console.error(error);
     }
   }
@@ -74,7 +101,21 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
-  openButton.addEventListener("click", openArticle);
+  articleLinks.forEach((link, index) => {
+    link.addEventListener("click", (event) => {
+      event.preventDefault();
+      loadArticle(index);
+    });
+  });
+
+  previousButton.addEventListener("click", () => {
+    loadArticle(currentIndex - 1);
+  });
+
+  nextButton.addEventListener("click", () => {
+    loadArticle(currentIndex + 1);
+  });
+
   closeTop.addEventListener("click", closeArticle);
   closeBottom.addEventListener("click", closeArticle);
 
