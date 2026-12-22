@@ -81,3 +81,28 @@
   .loks-featured-content { padding:30px 24px 36px; }
   .loks-featured-section { padding-top:28px; }
 }
+
+/* ACTUAL DATU AMNTAK PUBMAT IN THE MAIN SALSILA FEATURE CARD */
+.loks-featured-image {
+  padding: 0;
+  min-height: 0;
+  background: #173d31;
+}
+.loks-featured-image::before,
+.loks-featured-image::after {
+  display: none;
+}
+.loks-featured-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 390px;
+  object-fit: cover;
+  object-position: center;
+}
+@media (max-width: 760px) {
+  .loks-featured-image img {
+    min-height: 0;
+    height: auto;
+  }
+}
