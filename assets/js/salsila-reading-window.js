@@ -1,6 +1,8 @@
 document.addEventListener("DOMContentLoaded", () => {
   const articleLinks = Array.from(
-    document.querySelectorAll(".salsila-featured-card .salsila-feature-link"),
+    document.querySelectorAll(
+      ".loks-featured-card .salsila-feature-link, .salsila-featured-card .salsila-feature-link",
+    ),
   );
 
   const dialog = document.getElementById("salsila-reading-window");
