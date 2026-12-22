@@ -1,0 +1,108 @@
+/* LOKS A DATU FEATURE AND ARTICLE */
+.loks-featured-section {
+  padding: 42px 0 20px;
+  background: var(--ivory);
+}
+.loks-featured-card {
+  display: grid;
+  grid-template-columns: minmax(260px, 0.82fr) minmax(0, 1.35fr);
+  max-width: 1160px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: var(--white);
+  border: 1px solid var(--border);
+  box-shadow: 0 12px 35px rgba(64, 39, 31, 0.10);
+}
+.loks-featured-art {
+  min-height: 390px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 35px 24px;
+  text-align: center;
+  color: #f5e8d8;
+  background: radial-gradient(ellipse at 50% 20%, rgba(211,165,104,.23), transparent 45%), linear-gradient(145deg,#263e35,#49624e 55%,#40271f);
+  position: relative;
+  isolation: isolate;
+}
+.loks-featured-art::before,
+.loks-featured-art::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 230px;
+  height: 230px;
+  border: 1px solid rgba(240,196,159,.42);
+  border-radius: 50% 50% 8% 8%;
+  transform: rotate(45deg);
+}
+.loks-featured-art::after { width: 270px; height: 270px; border-color: rgba(240,196,159,.18); }
+.loks-art-kicker,.loks-art-place,.loks-art-caption {
+  font-family: Verdana,sans-serif;
+  letter-spacing: 2px;
+  font-size: 10px;
+  font-weight: 700;
+}
+.loks-featured-art strong {
+  margin: 20px 0 8px;
+  color: #f5e8d8;
+  font-family: Georgia,serif;
+  font-size: clamp(46px,6vw,70px);
+  line-height: .9;
+  letter-spacing: 2px;
+}
+.loks-art-place { font-size: 13px; letter-spacing: 4px; }
+.loks-art-rule { width: 72px; height: 1px; margin: 25px 0 18px; background: #d7b47a; }
+.loks-art-caption { line-height: 1.8; }
+.loks-featured-content { display:flex; flex-direction:column; justify-content:center; padding: clamp(28px,4vw,52px); }
+.loks-featured-content h2 { margin: 12px 0 12px; color:var(--sepia); font-size:clamp(26px,3vw,38px); line-height:1.2; }
+.loks-featured-subtitle { color:var(--terracotta)!important; font-style:italic; }
+.loks-featured-content p:not(.section-label) { color:var(--muted); line-height:1.8; }
+.loks-article-hero h1 { font-size:clamp(32px,4vw,48px); }
+.loks-article { padding-top:45px; padding-bottom:45px; }
+.loks-article-intro { margin-bottom:35px; }
+.loks-article-intro p:first-child { font-size:18px; line-height:1.85; color:var(--sepia); }
+.loks-article .chapter-section { margin:38px 0; }
+.loks-article .chapter-section h2 { margin-bottom:18px; }
+.loks-table-wrap { width:100%; overflow-x:auto; margin:24px 0 30px; }
+.loks-genealogy-table { width:100%; min-width:760px; border-collapse:collapse; font-size:14px; line-height:1.6; }
+.loks-genealogy-table th { padding:13px; text-align:left; color:#fff; background:var(--sepia); }
+.loks-genealogy-table td { padding:13px; vertical-align:top; border:1px solid var(--border); color:var(--muted); background:var(--white); }
+.loks-genealogy-table tbody tr:nth-child(even) td { background:var(--parchment); }
+.loks-sources h3 { margin:24px 0 8px; color:var(--terracotta); font-size:17px; }
+.loks-sources ul { padding-left:22px; }
+.loks-sources li { margin:0 0 10px; color:var(--muted); line-height:1.7; }
+.loks-back-link { max-width:900px; margin:0 auto 55px; padding:0 20px; }
+.loks-back-link a { color:var(--terracotta); font-weight:700; }
+@media (max-width:760px) {
+  .loks-featured-card { grid-template-columns:1fr; }
+  .loks-featured-art { min-height:270px; }
+  .loks-featured-content { padding:30px 24px 36px; }
+  .loks-featured-section { padding-top:28px; }
+}
+
+/* ACTUAL DATU AMNTAK PUBMAT IN THE MAIN SALSILA FEATURE CARD */
+.loks-featured-image {
+  padding: 0;
+  min-height: 0;
+  background: #173d31;
+}
+.loks-featured-image::before,
+.loks-featured-image::after {
+  display: none;
+}
+.loks-featured-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 390px;
+  object-fit: cover;
+  object-position: center;
+}
+@media (max-width: 760px) {
+  .loks-featured-image img {
+    min-height: 0;
+    height: auto;
+  }
+}
