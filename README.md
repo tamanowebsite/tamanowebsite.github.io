@@ -1,28 +1,42 @@
-# Tamano Digital Heritage
+﻿# Tamano Digital Heritage
 
-A static website built with HTML5, CSS3, and vanilla JavaScript.
+The digital heritage archive of the Tamano family.
 
-## Apply this migration to the existing local Git repository
+This website is built with plain HTML5, CSS3, and vanilla JavaScript. It does not require Eleventy, Nunjucks, Node.js, a package manager, or a build process.
 
-1. Extract this ZIP into `D:\GitHub\tamano-digital-heritage`, allowing the converted files to overwrite existing files.
-2. Open PowerShell in the project folder.
-3. Run ` powershell -ExecutionPolicy Bypass -File .\apply-static-migration.ps1 `.
-4. Review the changed files, then commit and push to `master`.
+## Website structure
 
-The cleanup script removes the retired Eleventy/Nunjucks source, build output, dependencies, and helper scripts. It does not touch `.git`.
+- `index.html`: homepage
+- `archives/`: archive pages
+- `biography/`: biography and memoir
+- `family/`: family heritage
+- `projects/`: projects
+- `reflections/`: reflections
+- `salsila/`: family salsila
+- `search/`: search page and related files
+- `the-road-from-ranao/`: memoir section
+- `writings/`: written works
+- `assets/css/`: shared stylesheets
+- `assets/js/`: shared JavaScript
+- `assets/images/`: images and visual assets
+
+Each section page is maintained as an `index.html` file in its section folder.
 
 ## Editing the website
 
-- Each page is an `index.html` file inside its section folder.
-- Shared styling is in `assets/css/`.
-- Shared interactions are in `assets/js/`.
-- Images and icons are in `assets/images/`.
-- Edit the relevant HTML file directly. There is no build command, package manager, or framework.
+1. Open the relevant HTML file in a code editor.
+2. Make the required content or markup changes.
+3. Edit the corresponding stylesheet in `assets/css/` for shared visual changes.
+4. Edit the relevant script in `assets/js/` for shared interactive behavior.
+5. Preview and test the affected page and its navigation links.
+6. Commit and push changes to the `master` branch.
+
+There is no build step. Edit the website files directly.
 
 ## Local preview
 
-Open the root `index.html` in a browser, or serve this folder with any basic static HTTP server.
+Open the root `index.html` in a browser. If a page uses browser features that require HTTP, preview the project with a basic local static HTTP server.
 
 ## Deployment
 
-GitHub Actions publishes the repository root to GitHub Pages whenever changes are pushed to `master`.
+GitHub Actions publishes the repository root to GitHub Pages whenever changes are pushed to `master`. Check the Actions tab in GitHub to confirm that a deployment completes successfully.
